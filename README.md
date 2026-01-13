@@ -1,4 +1,4 @@
-![App Screenshot](./assets/images/landingpage.png)
+![App Screenshot](./assets/images/screenshot.png)
 
 Live Url : [https://serkanafsar.github.io/Positivus-Landing-Page-Design-/](https://serkanafsar.github.io/Positivus-Landing-Page-Design-/)
 

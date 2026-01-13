@@ -1,0 +1,92 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+.hero-section {
+  font-family: $fontAgeo;
+  text-align: center;
+  @include respond-up(lg) {
+    text-align: left;
+  }
+
+  h1 {
+    color: $fontColor;
+    font-size: 55px;
+
+    line-height: 1;
+    @include respond-up(xl) {
+      font-size: 70px;
+      line-height: 81px; /* 115.714% */
+    }
+    font-weight: 850;
+  }
+  p {
+    color: #000;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 28.5px; /* 129.545% */
+
+    @include respond-up(lg) {
+      padding-right: 80px;
+    }
+  }
+}
+
+.section-vision {
+  h4 {
+    color: #000;
+    text-align: center;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.2; /* 79.167% */
+  }
+}
+
+.section-video {
+  .info {
+    h3 {
+      color: var(--Colors-Heading, #1e0e62);
+
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 32px; /* 145.455% */
+    }
+    p {
+      color: var(--Colors-Text, rgba(21, 20, 57, 0.4));
+
+      /* Text / Paragraph */
+
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 26px; /* 162.5% */
+    }
+  }
+}
+
+.section-testimonials {
+  .item {
+    font-family: $fontDmSans;
+
+    p {
+      color: $fontColor;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 500;
+      margin-bottom: 10px;
+      line-height: 28px; /* 155.556% */
+    }
+    span {
+      color: $fontColor;
+
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 26px; /* 185.714% */
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.3;
+    }
+  }
+}

@@ -1,0 +1,4551 @@
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Ageo";
+  src: url("../fonts/AgeoTrial-Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/DMSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/DMSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fontsDMSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+  margin: 0px;
+  padding: 0px;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root,
+#__next {
+  isolation: isolate;
+}
+
+@media all and (min-width: 0px) {
+  .p-1 {
+    padding: 2.2857142857px;
+  }
+  .py-1 {
+    padding: 2.2857142857px 0px;
+  }
+  .px-1 {
+    padding: 0px 1px;
+  }
+  .pt-1 {
+    padding-top: 2.2857142857px;
+  }
+  .pl-1 {
+    padding-left: 2.2857142857px;
+  }
+  .pr-1 {
+    padding-right: 2.2857142857px;
+  }
+  .pb-1 {
+    padding-bottom: 2.2857142857px;
+  }
+  .m-1 {
+    margin: 2.2857142857px;
+  }
+  .my-1 {
+    margin: 2.2857142857px 0px;
+  }
+  .mx-1 {
+    margin: 0px 2.2857142857px;
+  }
+  .mt-1 {
+    margin-top: 2.2857142857px;
+  }
+  .ml-1 {
+    margin-left: 2.2857142857px;
+  }
+  .mr-1 {
+    margin-right: 2.2857142857px;
+  }
+  .mb-1 {
+    margin-bottom: 2.2857142857px;
+  }
+  .p-2 {
+    padding: 4.5714285714px;
+  }
+  .py-2 {
+    padding: 4.5714285714px 0px;
+  }
+  .px-2 {
+    padding: 0px 2px;
+  }
+  .pt-2 {
+    padding-top: 4.5714285714px;
+  }
+  .pl-2 {
+    padding-left: 4.5714285714px;
+  }
+  .pr-2 {
+    padding-right: 4.5714285714px;
+  }
+  .pb-2 {
+    padding-bottom: 4.5714285714px;
+  }
+  .m-2 {
+    margin: 4.5714285714px;
+  }
+  .my-2 {
+    margin: 4.5714285714px 0px;
+  }
+  .mx-2 {
+    margin: 0px 4.5714285714px;
+  }
+  .mt-2 {
+    margin-top: 4.5714285714px;
+  }
+  .ml-2 {
+    margin-left: 4.5714285714px;
+  }
+  .mr-2 {
+    margin-right: 4.5714285714px;
+  }
+  .mb-2 {
+    margin-bottom: 4.5714285714px;
+  }
+  .p-3 {
+    padding: 6.8571428571px;
+  }
+  .py-3 {
+    padding: 6.8571428571px 0px;
+  }
+  .px-3 {
+    padding: 0px 3px;
+  }
+  .pt-3 {
+    padding-top: 6.8571428571px;
+  }
+  .pl-3 {
+    padding-left: 6.8571428571px;
+  }
+  .pr-3 {
+    padding-right: 6.8571428571px;
+  }
+  .pb-3 {
+    padding-bottom: 6.8571428571px;
+  }
+  .m-3 {
+    margin: 6.8571428571px;
+  }
+  .my-3 {
+    margin: 6.8571428571px 0px;
+  }
+  .mx-3 {
+    margin: 0px 6.8571428571px;
+  }
+  .mt-3 {
+    margin-top: 6.8571428571px;
+  }
+  .ml-3 {
+    margin-left: 6.8571428571px;
+  }
+  .mr-3 {
+    margin-right: 6.8571428571px;
+  }
+  .mb-3 {
+    margin-bottom: 6.8571428571px;
+  }
+  .p-4 {
+    padding: 9.1428571429px;
+  }
+  .py-4 {
+    padding: 9.1428571429px 0px;
+  }
+  .px-4 {
+    padding: 0px 4px;
+  }
+  .pt-4 {
+    padding-top: 9.1428571429px;
+  }
+  .pl-4 {
+    padding-left: 9.1428571429px;
+  }
+  .pr-4 {
+    padding-right: 9.1428571429px;
+  }
+  .pb-4 {
+    padding-bottom: 9.1428571429px;
+  }
+  .m-4 {
+    margin: 9.1428571429px;
+  }
+  .my-4 {
+    margin: 9.1428571429px 0px;
+  }
+  .mx-4 {
+    margin: 0px 9.1428571429px;
+  }
+  .mt-4 {
+    margin-top: 9.1428571429px;
+  }
+  .ml-4 {
+    margin-left: 9.1428571429px;
+  }
+  .mr-4 {
+    margin-right: 9.1428571429px;
+  }
+  .mb-4 {
+    margin-bottom: 9.1428571429px;
+  }
+  .p-5 {
+    padding: 11.4285714286px;
+  }
+  .py-5 {
+    padding: 11.4285714286px 0px;
+  }
+  .px-5 {
+    padding: 0px 5px;
+  }
+  .pt-5 {
+    padding-top: 11.4285714286px;
+  }
+  .pl-5 {
+    padding-left: 11.4285714286px;
+  }
+  .pr-5 {
+    padding-right: 11.4285714286px;
+  }
+  .pb-5 {
+    padding-bottom: 11.4285714286px;
+  }
+  .m-5 {
+    margin: 11.4285714286px;
+  }
+  .my-5 {
+    margin: 11.4285714286px 0px;
+  }
+  .mx-5 {
+    margin: 0px 11.4285714286px;
+  }
+  .mt-5 {
+    margin-top: 11.4285714286px;
+  }
+  .ml-5 {
+    margin-left: 11.4285714286px;
+  }
+  .mr-5 {
+    margin-right: 11.4285714286px;
+  }
+  .mb-5 {
+    margin-bottom: 11.4285714286px;
+  }
+  .p-6 {
+    padding: 13.7142857143px;
+  }
+  .py-6 {
+    padding: 13.7142857143px 0px;
+  }
+  .px-6 {
+    padding: 0px 6px;
+  }
+  .pt-6 {
+    padding-top: 13.7142857143px;
+  }
+  .pl-6 {
+    padding-left: 13.7142857143px;
+  }
+  .pr-6 {
+    padding-right: 13.7142857143px;
+  }
+  .pb-6 {
+    padding-bottom: 13.7142857143px;
+  }
+  .m-6 {
+    margin: 13.7142857143px;
+  }
+  .my-6 {
+    margin: 13.7142857143px 0px;
+  }
+  .mx-6 {
+    margin: 0px 13.7142857143px;
+  }
+  .mt-6 {
+    margin-top: 13.7142857143px;
+  }
+  .ml-6 {
+    margin-left: 13.7142857143px;
+  }
+  .mr-6 {
+    margin-right: 13.7142857143px;
+  }
+  .mb-6 {
+    margin-bottom: 13.7142857143px;
+  }
+  .p-7 {
+    padding: 16px;
+  }
+  .py-7 {
+    padding: 16px 0px;
+  }
+  .px-7 {
+    padding: 0px 7px;
+  }
+  .pt-7 {
+    padding-top: 16px;
+  }
+  .pl-7 {
+    padding-left: 16px;
+  }
+  .pr-7 {
+    padding-right: 16px;
+  }
+  .pb-7 {
+    padding-bottom: 16px;
+  }
+  .m-7 {
+    margin: 16px;
+  }
+  .my-7 {
+    margin: 16px 0px;
+  }
+  .mx-7 {
+    margin: 0px 16px;
+  }
+  .mt-7 {
+    margin-top: 16px;
+  }
+  .ml-7 {
+    margin-left: 16px;
+  }
+  .mr-7 {
+    margin-right: 16px;
+  }
+  .mb-7 {
+    margin-bottom: 16px;
+  }
+  .p-8 {
+    padding: 18.2857142857px;
+  }
+  .py-8 {
+    padding: 18.2857142857px 0px;
+  }
+  .px-8 {
+    padding: 0px 8px;
+  }
+  .pt-8 {
+    padding-top: 18.2857142857px;
+  }
+  .pl-8 {
+    padding-left: 18.2857142857px;
+  }
+  .pr-8 {
+    padding-right: 18.2857142857px;
+  }
+  .pb-8 {
+    padding-bottom: 18.2857142857px;
+  }
+  .m-8 {
+    margin: 18.2857142857px;
+  }
+  .my-8 {
+    margin: 18.2857142857px 0px;
+  }
+  .mx-8 {
+    margin: 0px 18.2857142857px;
+  }
+  .mt-8 {
+    margin-top: 18.2857142857px;
+  }
+  .ml-8 {
+    margin-left: 18.2857142857px;
+  }
+  .mr-8 {
+    margin-right: 18.2857142857px;
+  }
+  .mb-8 {
+    margin-bottom: 18.2857142857px;
+  }
+  .p-9 {
+    padding: 20.5714285714px;
+  }
+  .py-9 {
+    padding: 20.5714285714px 0px;
+  }
+  .px-9 {
+    padding: 0px 9px;
+  }
+  .pt-9 {
+    padding-top: 20.5714285714px;
+  }
+  .pl-9 {
+    padding-left: 20.5714285714px;
+  }
+  .pr-9 {
+    padding-right: 20.5714285714px;
+  }
+  .pb-9 {
+    padding-bottom: 20.5714285714px;
+  }
+  .m-9 {
+    margin: 20.5714285714px;
+  }
+  .my-9 {
+    margin: 20.5714285714px 0px;
+  }
+  .mx-9 {
+    margin: 0px 20.5714285714px;
+  }
+  .mt-9 {
+    margin-top: 20.5714285714px;
+  }
+  .ml-9 {
+    margin-left: 20.5714285714px;
+  }
+  .mr-9 {
+    margin-right: 20.5714285714px;
+  }
+  .mb-9 {
+    margin-bottom: 20.5714285714px;
+  }
+  .p-10 {
+    padding: 22.8571428571px;
+  }
+  .py-10 {
+    padding: 22.8571428571px 0px;
+  }
+  .px-10 {
+    padding: 0px 10px;
+  }
+  .pt-10 {
+    padding-top: 22.8571428571px;
+  }
+  .pl-10 {
+    padding-left: 22.8571428571px;
+  }
+  .pr-10 {
+    padding-right: 22.8571428571px;
+  }
+  .pb-10 {
+    padding-bottom: 22.8571428571px;
+  }
+  .m-10 {
+    margin: 22.8571428571px;
+  }
+  .my-10 {
+    margin: 22.8571428571px 0px;
+  }
+  .mx-10 {
+    margin: 0px 22.8571428571px;
+  }
+  .mt-10 {
+    margin-top: 22.8571428571px;
+  }
+  .ml-10 {
+    margin-left: 22.8571428571px;
+  }
+  .mr-10 {
+    margin-right: 22.8571428571px;
+  }
+  .mb-10 {
+    margin-bottom: 22.8571428571px;
+  }
+  .p-11 {
+    padding: 25.1428571429px;
+  }
+  .py-11 {
+    padding: 25.1428571429px 0px;
+  }
+  .px-11 {
+    padding: 0px 11px;
+  }
+  .pt-11 {
+    padding-top: 25.1428571429px;
+  }
+  .pl-11 {
+    padding-left: 25.1428571429px;
+  }
+  .pr-11 {
+    padding-right: 25.1428571429px;
+  }
+  .pb-11 {
+    padding-bottom: 25.1428571429px;
+  }
+  .m-11 {
+    margin: 25.1428571429px;
+  }
+  .my-11 {
+    margin: 25.1428571429px 0px;
+  }
+  .mx-11 {
+    margin: 0px 25.1428571429px;
+  }
+  .mt-11 {
+    margin-top: 25.1428571429px;
+  }
+  .ml-11 {
+    margin-left: 25.1428571429px;
+  }
+  .mr-11 {
+    margin-right: 25.1428571429px;
+  }
+  .mb-11 {
+    margin-bottom: 25.1428571429px;
+  }
+  .p-12 {
+    padding: 27.4285714286px;
+  }
+  .py-12 {
+    padding: 27.4285714286px 0px;
+  }
+  .px-12 {
+    padding: 0px 12px;
+  }
+  .pt-12 {
+    padding-top: 27.4285714286px;
+  }
+  .pl-12 {
+    padding-left: 27.4285714286px;
+  }
+  .pr-12 {
+    padding-right: 27.4285714286px;
+  }
+  .pb-12 {
+    padding-bottom: 27.4285714286px;
+  }
+  .m-12 {
+    margin: 27.4285714286px;
+  }
+  .my-12 {
+    margin: 27.4285714286px 0px;
+  }
+  .mx-12 {
+    margin: 0px 27.4285714286px;
+  }
+  .mt-12 {
+    margin-top: 27.4285714286px;
+  }
+  .ml-12 {
+    margin-left: 27.4285714286px;
+  }
+  .mr-12 {
+    margin-right: 27.4285714286px;
+  }
+  .mb-12 {
+    margin-bottom: 27.4285714286px;
+  }
+  .p-13 {
+    padding: 29.7142857143px;
+  }
+  .py-13 {
+    padding: 29.7142857143px 0px;
+  }
+  .px-13 {
+    padding: 0px 13px;
+  }
+  .pt-13 {
+    padding-top: 29.7142857143px;
+  }
+  .pl-13 {
+    padding-left: 29.7142857143px;
+  }
+  .pr-13 {
+    padding-right: 29.7142857143px;
+  }
+  .pb-13 {
+    padding-bottom: 29.7142857143px;
+  }
+  .m-13 {
+    margin: 29.7142857143px;
+  }
+  .my-13 {
+    margin: 29.7142857143px 0px;
+  }
+  .mx-13 {
+    margin: 0px 29.7142857143px;
+  }
+  .mt-13 {
+    margin-top: 29.7142857143px;
+  }
+  .ml-13 {
+    margin-left: 29.7142857143px;
+  }
+  .mr-13 {
+    margin-right: 29.7142857143px;
+  }
+  .mb-13 {
+    margin-bottom: 29.7142857143px;
+  }
+  .p-14 {
+    padding: 32px;
+  }
+  .py-14 {
+    padding: 32px 0px;
+  }
+  .px-14 {
+    padding: 0px 14px;
+  }
+  .pt-14 {
+    padding-top: 32px;
+  }
+  .pl-14 {
+    padding-left: 32px;
+  }
+  .pr-14 {
+    padding-right: 32px;
+  }
+  .pb-14 {
+    padding-bottom: 32px;
+  }
+  .m-14 {
+    margin: 32px;
+  }
+  .my-14 {
+    margin: 32px 0px;
+  }
+  .mx-14 {
+    margin: 0px 32px;
+  }
+  .mt-14 {
+    margin-top: 32px;
+  }
+  .ml-14 {
+    margin-left: 32px;
+  }
+  .mr-14 {
+    margin-right: 32px;
+  }
+  .mb-14 {
+    margin-bottom: 32px;
+  }
+  .p-15 {
+    padding: 34.2857142857px;
+  }
+  .py-15 {
+    padding: 34.2857142857px 0px;
+  }
+  .px-15 {
+    padding: 0px 15px;
+  }
+  .pt-15 {
+    padding-top: 34.2857142857px;
+  }
+  .pl-15 {
+    padding-left: 34.2857142857px;
+  }
+  .pr-15 {
+    padding-right: 34.2857142857px;
+  }
+  .pb-15 {
+    padding-bottom: 34.2857142857px;
+  }
+  .m-15 {
+    margin: 34.2857142857px;
+  }
+  .my-15 {
+    margin: 34.2857142857px 0px;
+  }
+  .mx-15 {
+    margin: 0px 34.2857142857px;
+  }
+  .mt-15 {
+    margin-top: 34.2857142857px;
+  }
+  .ml-15 {
+    margin-left: 34.2857142857px;
+  }
+  .mr-15 {
+    margin-right: 34.2857142857px;
+  }
+  .mb-15 {
+    margin-bottom: 34.2857142857px;
+  }
+}
+@media all and (min-width: 576px) {
+  .p-1 {
+    padding: 3.2914285714px;
+  }
+  .py-1 {
+    padding: 3.2914285714px 0px;
+  }
+  .px-1 {
+    padding: 0px 1px;
+  }
+  .pt-1 {
+    padding-top: 3.2914285714px;
+  }
+  .pl-1 {
+    padding-left: 3.2914285714px;
+  }
+  .pr-1 {
+    padding-right: 3.2914285714px;
+  }
+  .pb-1 {
+    padding-bottom: 3.2914285714px;
+  }
+  .m-1 {
+    margin: 3.2914285714px;
+  }
+  .my-1 {
+    margin: 3.2914285714px 0px;
+  }
+  .mx-1 {
+    margin: 0px 3.2914285714px;
+  }
+  .mt-1 {
+    margin-top: 3.2914285714px;
+  }
+  .ml-1 {
+    margin-left: 3.2914285714px;
+  }
+  .mr-1 {
+    margin-right: 3.2914285714px;
+  }
+  .mb-1 {
+    margin-bottom: 3.2914285714px;
+  }
+  .p-2 {
+    padding: 6.5828571429px;
+  }
+  .py-2 {
+    padding: 6.5828571429px 0px;
+  }
+  .px-2 {
+    padding: 0px 2px;
+  }
+  .pt-2 {
+    padding-top: 6.5828571429px;
+  }
+  .pl-2 {
+    padding-left: 6.5828571429px;
+  }
+  .pr-2 {
+    padding-right: 6.5828571429px;
+  }
+  .pb-2 {
+    padding-bottom: 6.5828571429px;
+  }
+  .m-2 {
+    margin: 6.5828571429px;
+  }
+  .my-2 {
+    margin: 6.5828571429px 0px;
+  }
+  .mx-2 {
+    margin: 0px 6.5828571429px;
+  }
+  .mt-2 {
+    margin-top: 6.5828571429px;
+  }
+  .ml-2 {
+    margin-left: 6.5828571429px;
+  }
+  .mr-2 {
+    margin-right: 6.5828571429px;
+  }
+  .mb-2 {
+    margin-bottom: 6.5828571429px;
+  }
+  .p-3 {
+    padding: 9.8742857143px;
+  }
+  .py-3 {
+    padding: 9.8742857143px 0px;
+  }
+  .px-3 {
+    padding: 0px 3px;
+  }
+  .pt-3 {
+    padding-top: 9.8742857143px;
+  }
+  .pl-3 {
+    padding-left: 9.8742857143px;
+  }
+  .pr-3 {
+    padding-right: 9.8742857143px;
+  }
+  .pb-3 {
+    padding-bottom: 9.8742857143px;
+  }
+  .m-3 {
+    margin: 9.8742857143px;
+  }
+  .my-3 {
+    margin: 9.8742857143px 0px;
+  }
+  .mx-3 {
+    margin: 0px 9.8742857143px;
+  }
+  .mt-3 {
+    margin-top: 9.8742857143px;
+  }
+  .ml-3 {
+    margin-left: 9.8742857143px;
+  }
+  .mr-3 {
+    margin-right: 9.8742857143px;
+  }
+  .mb-3 {
+    margin-bottom: 9.8742857143px;
+  }
+  .p-4 {
+    padding: 13.1657142857px;
+  }
+  .py-4 {
+    padding: 13.1657142857px 0px;
+  }
+  .px-4 {
+    padding: 0px 4px;
+  }
+  .pt-4 {
+    padding-top: 13.1657142857px;
+  }
+  .pl-4 {
+    padding-left: 13.1657142857px;
+  }
+  .pr-4 {
+    padding-right: 13.1657142857px;
+  }
+  .pb-4 {
+    padding-bottom: 13.1657142857px;
+  }
+  .m-4 {
+    margin: 13.1657142857px;
+  }
+  .my-4 {
+    margin: 13.1657142857px 0px;
+  }
+  .mx-4 {
+    margin: 0px 13.1657142857px;
+  }
+  .mt-4 {
+    margin-top: 13.1657142857px;
+  }
+  .ml-4 {
+    margin-left: 13.1657142857px;
+  }
+  .mr-4 {
+    margin-right: 13.1657142857px;
+  }
+  .mb-4 {
+    margin-bottom: 13.1657142857px;
+  }
+  .p-5 {
+    padding: 16.4571428571px;
+  }
+  .py-5 {
+    padding: 16.4571428571px 0px;
+  }
+  .px-5 {
+    padding: 0px 5px;
+  }
+  .pt-5 {
+    padding-top: 16.4571428571px;
+  }
+  .pl-5 {
+    padding-left: 16.4571428571px;
+  }
+  .pr-5 {
+    padding-right: 16.4571428571px;
+  }
+  .pb-5 {
+    padding-bottom: 16.4571428571px;
+  }
+  .m-5 {
+    margin: 16.4571428571px;
+  }
+  .my-5 {
+    margin: 16.4571428571px 0px;
+  }
+  .mx-5 {
+    margin: 0px 16.4571428571px;
+  }
+  .mt-5 {
+    margin-top: 16.4571428571px;
+  }
+  .ml-5 {
+    margin-left: 16.4571428571px;
+  }
+  .mr-5 {
+    margin-right: 16.4571428571px;
+  }
+  .mb-5 {
+    margin-bottom: 16.4571428571px;
+  }
+  .p-6 {
+    padding: 19.7485714286px;
+  }
+  .py-6 {
+    padding: 19.7485714286px 0px;
+  }
+  .px-6 {
+    padding: 0px 6px;
+  }
+  .pt-6 {
+    padding-top: 19.7485714286px;
+  }
+  .pl-6 {
+    padding-left: 19.7485714286px;
+  }
+  .pr-6 {
+    padding-right: 19.7485714286px;
+  }
+  .pb-6 {
+    padding-bottom: 19.7485714286px;
+  }
+  .m-6 {
+    margin: 19.7485714286px;
+  }
+  .my-6 {
+    margin: 19.7485714286px 0px;
+  }
+  .mx-6 {
+    margin: 0px 19.7485714286px;
+  }
+  .mt-6 {
+    margin-top: 19.7485714286px;
+  }
+  .ml-6 {
+    margin-left: 19.7485714286px;
+  }
+  .mr-6 {
+    margin-right: 19.7485714286px;
+  }
+  .mb-6 {
+    margin-bottom: 19.7485714286px;
+  }
+  .p-7 {
+    padding: 23.04px;
+  }
+  .py-7 {
+    padding: 23.04px 0px;
+  }
+  .px-7 {
+    padding: 0px 7px;
+  }
+  .pt-7 {
+    padding-top: 23.04px;
+  }
+  .pl-7 {
+    padding-left: 23.04px;
+  }
+  .pr-7 {
+    padding-right: 23.04px;
+  }
+  .pb-7 {
+    padding-bottom: 23.04px;
+  }
+  .m-7 {
+    margin: 23.04px;
+  }
+  .my-7 {
+    margin: 23.04px 0px;
+  }
+  .mx-7 {
+    margin: 0px 23.04px;
+  }
+  .mt-7 {
+    margin-top: 23.04px;
+  }
+  .ml-7 {
+    margin-left: 23.04px;
+  }
+  .mr-7 {
+    margin-right: 23.04px;
+  }
+  .mb-7 {
+    margin-bottom: 23.04px;
+  }
+  .p-8 {
+    padding: 26.3314285714px;
+  }
+  .py-8 {
+    padding: 26.3314285714px 0px;
+  }
+  .px-8 {
+    padding: 0px 8px;
+  }
+  .pt-8 {
+    padding-top: 26.3314285714px;
+  }
+  .pl-8 {
+    padding-left: 26.3314285714px;
+  }
+  .pr-8 {
+    padding-right: 26.3314285714px;
+  }
+  .pb-8 {
+    padding-bottom: 26.3314285714px;
+  }
+  .m-8 {
+    margin: 26.3314285714px;
+  }
+  .my-8 {
+    margin: 26.3314285714px 0px;
+  }
+  .mx-8 {
+    margin: 0px 26.3314285714px;
+  }
+  .mt-8 {
+    margin-top: 26.3314285714px;
+  }
+  .ml-8 {
+    margin-left: 26.3314285714px;
+  }
+  .mr-8 {
+    margin-right: 26.3314285714px;
+  }
+  .mb-8 {
+    margin-bottom: 26.3314285714px;
+  }
+  .p-9 {
+    padding: 29.6228571429px;
+  }
+  .py-9 {
+    padding: 29.6228571429px 0px;
+  }
+  .px-9 {
+    padding: 0px 9px;
+  }
+  .pt-9 {
+    padding-top: 29.6228571429px;
+  }
+  .pl-9 {
+    padding-left: 29.6228571429px;
+  }
+  .pr-9 {
+    padding-right: 29.6228571429px;
+  }
+  .pb-9 {
+    padding-bottom: 29.6228571429px;
+  }
+  .m-9 {
+    margin: 29.6228571429px;
+  }
+  .my-9 {
+    margin: 29.6228571429px 0px;
+  }
+  .mx-9 {
+    margin: 0px 29.6228571429px;
+  }
+  .mt-9 {
+    margin-top: 29.6228571429px;
+  }
+  .ml-9 {
+    margin-left: 29.6228571429px;
+  }
+  .mr-9 {
+    margin-right: 29.6228571429px;
+  }
+  .mb-9 {
+    margin-bottom: 29.6228571429px;
+  }
+  .p-10 {
+    padding: 32.9142857143px;
+  }
+  .py-10 {
+    padding: 32.9142857143px 0px;
+  }
+  .px-10 {
+    padding: 0px 10px;
+  }
+  .pt-10 {
+    padding-top: 32.9142857143px;
+  }
+  .pl-10 {
+    padding-left: 32.9142857143px;
+  }
+  .pr-10 {
+    padding-right: 32.9142857143px;
+  }
+  .pb-10 {
+    padding-bottom: 32.9142857143px;
+  }
+  .m-10 {
+    margin: 32.9142857143px;
+  }
+  .my-10 {
+    margin: 32.9142857143px 0px;
+  }
+  .mx-10 {
+    margin: 0px 32.9142857143px;
+  }
+  .mt-10 {
+    margin-top: 32.9142857143px;
+  }
+  .ml-10 {
+    margin-left: 32.9142857143px;
+  }
+  .mr-10 {
+    margin-right: 32.9142857143px;
+  }
+  .mb-10 {
+    margin-bottom: 32.9142857143px;
+  }
+  .p-11 {
+    padding: 36.2057142857px;
+  }
+  .py-11 {
+    padding: 36.2057142857px 0px;
+  }
+  .px-11 {
+    padding: 0px 11px;
+  }
+  .pt-11 {
+    padding-top: 36.2057142857px;
+  }
+  .pl-11 {
+    padding-left: 36.2057142857px;
+  }
+  .pr-11 {
+    padding-right: 36.2057142857px;
+  }
+  .pb-11 {
+    padding-bottom: 36.2057142857px;
+  }
+  .m-11 {
+    margin: 36.2057142857px;
+  }
+  .my-11 {
+    margin: 36.2057142857px 0px;
+  }
+  .mx-11 {
+    margin: 0px 36.2057142857px;
+  }
+  .mt-11 {
+    margin-top: 36.2057142857px;
+  }
+  .ml-11 {
+    margin-left: 36.2057142857px;
+  }
+  .mr-11 {
+    margin-right: 36.2057142857px;
+  }
+  .mb-11 {
+    margin-bottom: 36.2057142857px;
+  }
+  .p-12 {
+    padding: 39.4971428571px;
+  }
+  .py-12 {
+    padding: 39.4971428571px 0px;
+  }
+  .px-12 {
+    padding: 0px 12px;
+  }
+  .pt-12 {
+    padding-top: 39.4971428571px;
+  }
+  .pl-12 {
+    padding-left: 39.4971428571px;
+  }
+  .pr-12 {
+    padding-right: 39.4971428571px;
+  }
+  .pb-12 {
+    padding-bottom: 39.4971428571px;
+  }
+  .m-12 {
+    margin: 39.4971428571px;
+  }
+  .my-12 {
+    margin: 39.4971428571px 0px;
+  }
+  .mx-12 {
+    margin: 0px 39.4971428571px;
+  }
+  .mt-12 {
+    margin-top: 39.4971428571px;
+  }
+  .ml-12 {
+    margin-left: 39.4971428571px;
+  }
+  .mr-12 {
+    margin-right: 39.4971428571px;
+  }
+  .mb-12 {
+    margin-bottom: 39.4971428571px;
+  }
+  .p-13 {
+    padding: 42.7885714286px;
+  }
+  .py-13 {
+    padding: 42.7885714286px 0px;
+  }
+  .px-13 {
+    padding: 0px 13px;
+  }
+  .pt-13 {
+    padding-top: 42.7885714286px;
+  }
+  .pl-13 {
+    padding-left: 42.7885714286px;
+  }
+  .pr-13 {
+    padding-right: 42.7885714286px;
+  }
+  .pb-13 {
+    padding-bottom: 42.7885714286px;
+  }
+  .m-13 {
+    margin: 42.7885714286px;
+  }
+  .my-13 {
+    margin: 42.7885714286px 0px;
+  }
+  .mx-13 {
+    margin: 0px 42.7885714286px;
+  }
+  .mt-13 {
+    margin-top: 42.7885714286px;
+  }
+  .ml-13 {
+    margin-left: 42.7885714286px;
+  }
+  .mr-13 {
+    margin-right: 42.7885714286px;
+  }
+  .mb-13 {
+    margin-bottom: 42.7885714286px;
+  }
+  .p-14 {
+    padding: 46.08px;
+  }
+  .py-14 {
+    padding: 46.08px 0px;
+  }
+  .px-14 {
+    padding: 0px 14px;
+  }
+  .pt-14 {
+    padding-top: 46.08px;
+  }
+  .pl-14 {
+    padding-left: 46.08px;
+  }
+  .pr-14 {
+    padding-right: 46.08px;
+  }
+  .pb-14 {
+    padding-bottom: 46.08px;
+  }
+  .m-14 {
+    margin: 46.08px;
+  }
+  .my-14 {
+    margin: 46.08px 0px;
+  }
+  .mx-14 {
+    margin: 0px 46.08px;
+  }
+  .mt-14 {
+    margin-top: 46.08px;
+  }
+  .ml-14 {
+    margin-left: 46.08px;
+  }
+  .mr-14 {
+    margin-right: 46.08px;
+  }
+  .mb-14 {
+    margin-bottom: 46.08px;
+  }
+  .p-15 {
+    padding: 49.3714285714px;
+  }
+  .py-15 {
+    padding: 49.3714285714px 0px;
+  }
+  .px-15 {
+    padding: 0px 15px;
+  }
+  .pt-15 {
+    padding-top: 49.3714285714px;
+  }
+  .pl-15 {
+    padding-left: 49.3714285714px;
+  }
+  .pr-15 {
+    padding-right: 49.3714285714px;
+  }
+  .pb-15 {
+    padding-bottom: 49.3714285714px;
+  }
+  .m-15 {
+    margin: 49.3714285714px;
+  }
+  .my-15 {
+    margin: 49.3714285714px 0px;
+  }
+  .mx-15 {
+    margin: 0px 49.3714285714px;
+  }
+  .mt-15 {
+    margin-top: 49.3714285714px;
+  }
+  .ml-15 {
+    margin-left: 49.3714285714px;
+  }
+  .mr-15 {
+    margin-right: 49.3714285714px;
+  }
+  .mb-15 {
+    margin-bottom: 49.3714285714px;
+  }
+}
+@media all and (min-width: 768px) {
+  .p-1 {
+    padding: 4.3885714286px;
+  }
+  .py-1 {
+    padding: 4.3885714286px 0px;
+  }
+  .px-1 {
+    padding: 0px 1px;
+  }
+  .pt-1 {
+    padding-top: 4.3885714286px;
+  }
+  .pl-1 {
+    padding-left: 4.3885714286px;
+  }
+  .pr-1 {
+    padding-right: 4.3885714286px;
+  }
+  .pb-1 {
+    padding-bottom: 4.3885714286px;
+  }
+  .m-1 {
+    margin: 4.3885714286px;
+  }
+  .my-1 {
+    margin: 4.3885714286px 0px;
+  }
+  .mx-1 {
+    margin: 0px 4.3885714286px;
+  }
+  .mt-1 {
+    margin-top: 4.3885714286px;
+  }
+  .ml-1 {
+    margin-left: 4.3885714286px;
+  }
+  .mr-1 {
+    margin-right: 4.3885714286px;
+  }
+  .mb-1 {
+    margin-bottom: 4.3885714286px;
+  }
+  .p-2 {
+    padding: 8.7771428571px;
+  }
+  .py-2 {
+    padding: 8.7771428571px 0px;
+  }
+  .px-2 {
+    padding: 0px 2px;
+  }
+  .pt-2 {
+    padding-top: 8.7771428571px;
+  }
+  .pl-2 {
+    padding-left: 8.7771428571px;
+  }
+  .pr-2 {
+    padding-right: 8.7771428571px;
+  }
+  .pb-2 {
+    padding-bottom: 8.7771428571px;
+  }
+  .m-2 {
+    margin: 8.7771428571px;
+  }
+  .my-2 {
+    margin: 8.7771428571px 0px;
+  }
+  .mx-2 {
+    margin: 0px 8.7771428571px;
+  }
+  .mt-2 {
+    margin-top: 8.7771428571px;
+  }
+  .ml-2 {
+    margin-left: 8.7771428571px;
+  }
+  .mr-2 {
+    margin-right: 8.7771428571px;
+  }
+  .mb-2 {
+    margin-bottom: 8.7771428571px;
+  }
+  .p-3 {
+    padding: 13.1657142857px;
+  }
+  .py-3 {
+    padding: 13.1657142857px 0px;
+  }
+  .px-3 {
+    padding: 0px 3px;
+  }
+  .pt-3 {
+    padding-top: 13.1657142857px;
+  }
+  .pl-3 {
+    padding-left: 13.1657142857px;
+  }
+  .pr-3 {
+    padding-right: 13.1657142857px;
+  }
+  .pb-3 {
+    padding-bottom: 13.1657142857px;
+  }
+  .m-3 {
+    margin: 13.1657142857px;
+  }
+  .my-3 {
+    margin: 13.1657142857px 0px;
+  }
+  .mx-3 {
+    margin: 0px 13.1657142857px;
+  }
+  .mt-3 {
+    margin-top: 13.1657142857px;
+  }
+  .ml-3 {
+    margin-left: 13.1657142857px;
+  }
+  .mr-3 {
+    margin-right: 13.1657142857px;
+  }
+  .mb-3 {
+    margin-bottom: 13.1657142857px;
+  }
+  .p-4 {
+    padding: 17.5542857143px;
+  }
+  .py-4 {
+    padding: 17.5542857143px 0px;
+  }
+  .px-4 {
+    padding: 0px 4px;
+  }
+  .pt-4 {
+    padding-top: 17.5542857143px;
+  }
+  .pl-4 {
+    padding-left: 17.5542857143px;
+  }
+  .pr-4 {
+    padding-right: 17.5542857143px;
+  }
+  .pb-4 {
+    padding-bottom: 17.5542857143px;
+  }
+  .m-4 {
+    margin: 17.5542857143px;
+  }
+  .my-4 {
+    margin: 17.5542857143px 0px;
+  }
+  .mx-4 {
+    margin: 0px 17.5542857143px;
+  }
+  .mt-4 {
+    margin-top: 17.5542857143px;
+  }
+  .ml-4 {
+    margin-left: 17.5542857143px;
+  }
+  .mr-4 {
+    margin-right: 17.5542857143px;
+  }
+  .mb-4 {
+    margin-bottom: 17.5542857143px;
+  }
+  .p-5 {
+    padding: 21.9428571429px;
+  }
+  .py-5 {
+    padding: 21.9428571429px 0px;
+  }
+  .px-5 {
+    padding: 0px 5px;
+  }
+  .pt-5 {
+    padding-top: 21.9428571429px;
+  }
+  .pl-5 {
+    padding-left: 21.9428571429px;
+  }
+  .pr-5 {
+    padding-right: 21.9428571429px;
+  }
+  .pb-5 {
+    padding-bottom: 21.9428571429px;
+  }
+  .m-5 {
+    margin: 21.9428571429px;
+  }
+  .my-5 {
+    margin: 21.9428571429px 0px;
+  }
+  .mx-5 {
+    margin: 0px 21.9428571429px;
+  }
+  .mt-5 {
+    margin-top: 21.9428571429px;
+  }
+  .ml-5 {
+    margin-left: 21.9428571429px;
+  }
+  .mr-5 {
+    margin-right: 21.9428571429px;
+  }
+  .mb-5 {
+    margin-bottom: 21.9428571429px;
+  }
+  .p-6 {
+    padding: 26.3314285714px;
+  }
+  .py-6 {
+    padding: 26.3314285714px 0px;
+  }
+  .px-6 {
+    padding: 0px 6px;
+  }
+  .pt-6 {
+    padding-top: 26.3314285714px;
+  }
+  .pl-6 {
+    padding-left: 26.3314285714px;
+  }
+  .pr-6 {
+    padding-right: 26.3314285714px;
+  }
+  .pb-6 {
+    padding-bottom: 26.3314285714px;
+  }
+  .m-6 {
+    margin: 26.3314285714px;
+  }
+  .my-6 {
+    margin: 26.3314285714px 0px;
+  }
+  .mx-6 {
+    margin: 0px 26.3314285714px;
+  }
+  .mt-6 {
+    margin-top: 26.3314285714px;
+  }
+  .ml-6 {
+    margin-left: 26.3314285714px;
+  }
+  .mr-6 {
+    margin-right: 26.3314285714px;
+  }
+  .mb-6 {
+    margin-bottom: 26.3314285714px;
+  }
+  .p-7 {
+    padding: 30.72px;
+  }
+  .py-7 {
+    padding: 30.72px 0px;
+  }
+  .px-7 {
+    padding: 0px 7px;
+  }
+  .pt-7 {
+    padding-top: 30.72px;
+  }
+  .pl-7 {
+    padding-left: 30.72px;
+  }
+  .pr-7 {
+    padding-right: 30.72px;
+  }
+  .pb-7 {
+    padding-bottom: 30.72px;
+  }
+  .m-7 {
+    margin: 30.72px;
+  }
+  .my-7 {
+    margin: 30.72px 0px;
+  }
+  .mx-7 {
+    margin: 0px 30.72px;
+  }
+  .mt-7 {
+    margin-top: 30.72px;
+  }
+  .ml-7 {
+    margin-left: 30.72px;
+  }
+  .mr-7 {
+    margin-right: 30.72px;
+  }
+  .mb-7 {
+    margin-bottom: 30.72px;
+  }
+  .p-8 {
+    padding: 35.1085714286px;
+  }
+  .py-8 {
+    padding: 35.1085714286px 0px;
+  }
+  .px-8 {
+    padding: 0px 8px;
+  }
+  .pt-8 {
+    padding-top: 35.1085714286px;
+  }
+  .pl-8 {
+    padding-left: 35.1085714286px;
+  }
+  .pr-8 {
+    padding-right: 35.1085714286px;
+  }
+  .pb-8 {
+    padding-bottom: 35.1085714286px;
+  }
+  .m-8 {
+    margin: 35.1085714286px;
+  }
+  .my-8 {
+    margin: 35.1085714286px 0px;
+  }
+  .mx-8 {
+    margin: 0px 35.1085714286px;
+  }
+  .mt-8 {
+    margin-top: 35.1085714286px;
+  }
+  .ml-8 {
+    margin-left: 35.1085714286px;
+  }
+  .mr-8 {
+    margin-right: 35.1085714286px;
+  }
+  .mb-8 {
+    margin-bottom: 35.1085714286px;
+  }
+  .p-9 {
+    padding: 39.4971428571px;
+  }
+  .py-9 {
+    padding: 39.4971428571px 0px;
+  }
+  .px-9 {
+    padding: 0px 9px;
+  }
+  .pt-9 {
+    padding-top: 39.4971428571px;
+  }
+  .pl-9 {
+    padding-left: 39.4971428571px;
+  }
+  .pr-9 {
+    padding-right: 39.4971428571px;
+  }
+  .pb-9 {
+    padding-bottom: 39.4971428571px;
+  }
+  .m-9 {
+    margin: 39.4971428571px;
+  }
+  .my-9 {
+    margin: 39.4971428571px 0px;
+  }
+  .mx-9 {
+    margin: 0px 39.4971428571px;
+  }
+  .mt-9 {
+    margin-top: 39.4971428571px;
+  }
+  .ml-9 {
+    margin-left: 39.4971428571px;
+  }
+  .mr-9 {
+    margin-right: 39.4971428571px;
+  }
+  .mb-9 {
+    margin-bottom: 39.4971428571px;
+  }
+  .p-10 {
+    padding: 43.8857142857px;
+  }
+  .py-10 {
+    padding: 43.8857142857px 0px;
+  }
+  .px-10 {
+    padding: 0px 10px;
+  }
+  .pt-10 {
+    padding-top: 43.8857142857px;
+  }
+  .pl-10 {
+    padding-left: 43.8857142857px;
+  }
+  .pr-10 {
+    padding-right: 43.8857142857px;
+  }
+  .pb-10 {
+    padding-bottom: 43.8857142857px;
+  }
+  .m-10 {
+    margin: 43.8857142857px;
+  }
+  .my-10 {
+    margin: 43.8857142857px 0px;
+  }
+  .mx-10 {
+    margin: 0px 43.8857142857px;
+  }
+  .mt-10 {
+    margin-top: 43.8857142857px;
+  }
+  .ml-10 {
+    margin-left: 43.8857142857px;
+  }
+  .mr-10 {
+    margin-right: 43.8857142857px;
+  }
+  .mb-10 {
+    margin-bottom: 43.8857142857px;
+  }
+  .p-11 {
+    padding: 48.2742857143px;
+  }
+  .py-11 {
+    padding: 48.2742857143px 0px;
+  }
+  .px-11 {
+    padding: 0px 11px;
+  }
+  .pt-11 {
+    padding-top: 48.2742857143px;
+  }
+  .pl-11 {
+    padding-left: 48.2742857143px;
+  }
+  .pr-11 {
+    padding-right: 48.2742857143px;
+  }
+  .pb-11 {
+    padding-bottom: 48.2742857143px;
+  }
+  .m-11 {
+    margin: 48.2742857143px;
+  }
+  .my-11 {
+    margin: 48.2742857143px 0px;
+  }
+  .mx-11 {
+    margin: 0px 48.2742857143px;
+  }
+  .mt-11 {
+    margin-top: 48.2742857143px;
+  }
+  .ml-11 {
+    margin-left: 48.2742857143px;
+  }
+  .mr-11 {
+    margin-right: 48.2742857143px;
+  }
+  .mb-11 {
+    margin-bottom: 48.2742857143px;
+  }
+  .p-12 {
+    padding: 52.6628571429px;
+  }
+  .py-12 {
+    padding: 52.6628571429px 0px;
+  }
+  .px-12 {
+    padding: 0px 12px;
+  }
+  .pt-12 {
+    padding-top: 52.6628571429px;
+  }
+  .pl-12 {
+    padding-left: 52.6628571429px;
+  }
+  .pr-12 {
+    padding-right: 52.6628571429px;
+  }
+  .pb-12 {
+    padding-bottom: 52.6628571429px;
+  }
+  .m-12 {
+    margin: 52.6628571429px;
+  }
+  .my-12 {
+    margin: 52.6628571429px 0px;
+  }
+  .mx-12 {
+    margin: 0px 52.6628571429px;
+  }
+  .mt-12 {
+    margin-top: 52.6628571429px;
+  }
+  .ml-12 {
+    margin-left: 52.6628571429px;
+  }
+  .mr-12 {
+    margin-right: 52.6628571429px;
+  }
+  .mb-12 {
+    margin-bottom: 52.6628571429px;
+  }
+  .p-13 {
+    padding: 57.0514285714px;
+  }
+  .py-13 {
+    padding: 57.0514285714px 0px;
+  }
+  .px-13 {
+    padding: 0px 13px;
+  }
+  .pt-13 {
+    padding-top: 57.0514285714px;
+  }
+  .pl-13 {
+    padding-left: 57.0514285714px;
+  }
+  .pr-13 {
+    padding-right: 57.0514285714px;
+  }
+  .pb-13 {
+    padding-bottom: 57.0514285714px;
+  }
+  .m-13 {
+    margin: 57.0514285714px;
+  }
+  .my-13 {
+    margin: 57.0514285714px 0px;
+  }
+  .mx-13 {
+    margin: 0px 57.0514285714px;
+  }
+  .mt-13 {
+    margin-top: 57.0514285714px;
+  }
+  .ml-13 {
+    margin-left: 57.0514285714px;
+  }
+  .mr-13 {
+    margin-right: 57.0514285714px;
+  }
+  .mb-13 {
+    margin-bottom: 57.0514285714px;
+  }
+  .p-14 {
+    padding: 61.44px;
+  }
+  .py-14 {
+    padding: 61.44px 0px;
+  }
+  .px-14 {
+    padding: 0px 14px;
+  }
+  .pt-14 {
+    padding-top: 61.44px;
+  }
+  .pl-14 {
+    padding-left: 61.44px;
+  }
+  .pr-14 {
+    padding-right: 61.44px;
+  }
+  .pb-14 {
+    padding-bottom: 61.44px;
+  }
+  .m-14 {
+    margin: 61.44px;
+  }
+  .my-14 {
+    margin: 61.44px 0px;
+  }
+  .mx-14 {
+    margin: 0px 61.44px;
+  }
+  .mt-14 {
+    margin-top: 61.44px;
+  }
+  .ml-14 {
+    margin-left: 61.44px;
+  }
+  .mr-14 {
+    margin-right: 61.44px;
+  }
+  .mb-14 {
+    margin-bottom: 61.44px;
+  }
+  .p-15 {
+    padding: 65.8285714286px;
+  }
+  .py-15 {
+    padding: 65.8285714286px 0px;
+  }
+  .px-15 {
+    padding: 0px 15px;
+  }
+  .pt-15 {
+    padding-top: 65.8285714286px;
+  }
+  .pl-15 {
+    padding-left: 65.8285714286px;
+  }
+  .pr-15 {
+    padding-right: 65.8285714286px;
+  }
+  .pb-15 {
+    padding-bottom: 65.8285714286px;
+  }
+  .m-15 {
+    margin: 65.8285714286px;
+  }
+  .my-15 {
+    margin: 65.8285714286px 0px;
+  }
+  .mx-15 {
+    margin: 0px 65.8285714286px;
+  }
+  .mt-15 {
+    margin-top: 65.8285714286px;
+  }
+  .ml-15 {
+    margin-left: 65.8285714286px;
+  }
+  .mr-15 {
+    margin-right: 65.8285714286px;
+  }
+  .mb-15 {
+    margin-bottom: 65.8285714286px;
+  }
+}
+@media all and (min-width: 992px) {
+  .p-1 {
+    padding: 5.6685714286px;
+  }
+  .py-1 {
+    padding: 5.6685714286px 0px;
+  }
+  .px-1 {
+    padding: 0px 1px;
+  }
+  .pt-1 {
+    padding-top: 5.6685714286px;
+  }
+  .pl-1 {
+    padding-left: 5.6685714286px;
+  }
+  .pr-1 {
+    padding-right: 5.6685714286px;
+  }
+  .pb-1 {
+    padding-bottom: 5.6685714286px;
+  }
+  .m-1 {
+    margin: 5.6685714286px;
+  }
+  .my-1 {
+    margin: 5.6685714286px 0px;
+  }
+  .mx-1 {
+    margin: 0px 5.6685714286px;
+  }
+  .mt-1 {
+    margin-top: 5.6685714286px;
+  }
+  .ml-1 {
+    margin-left: 5.6685714286px;
+  }
+  .mr-1 {
+    margin-right: 5.6685714286px;
+  }
+  .mb-1 {
+    margin-bottom: 5.6685714286px;
+  }
+  .p-2 {
+    padding: 11.3371428571px;
+  }
+  .py-2 {
+    padding: 11.3371428571px 0px;
+  }
+  .px-2 {
+    padding: 0px 2px;
+  }
+  .pt-2 {
+    padding-top: 11.3371428571px;
+  }
+  .pl-2 {
+    padding-left: 11.3371428571px;
+  }
+  .pr-2 {
+    padding-right: 11.3371428571px;
+  }
+  .pb-2 {
+    padding-bottom: 11.3371428571px;
+  }
+  .m-2 {
+    margin: 11.3371428571px;
+  }
+  .my-2 {
+    margin: 11.3371428571px 0px;
+  }
+  .mx-2 {
+    margin: 0px 11.3371428571px;
+  }
+  .mt-2 {
+    margin-top: 11.3371428571px;
+  }
+  .ml-2 {
+    margin-left: 11.3371428571px;
+  }
+  .mr-2 {
+    margin-right: 11.3371428571px;
+  }
+  .mb-2 {
+    margin-bottom: 11.3371428571px;
+  }
+  .p-3 {
+    padding: 17.0057142857px;
+  }
+  .py-3 {
+    padding: 17.0057142857px 0px;
+  }
+  .px-3 {
+    padding: 0px 3px;
+  }
+  .pt-3 {
+    padding-top: 17.0057142857px;
+  }
+  .pl-3 {
+    padding-left: 17.0057142857px;
+  }
+  .pr-3 {
+    padding-right: 17.0057142857px;
+  }
+  .pb-3 {
+    padding-bottom: 17.0057142857px;
+  }
+  .m-3 {
+    margin: 17.0057142857px;
+  }
+  .my-3 {
+    margin: 17.0057142857px 0px;
+  }
+  .mx-3 {
+    margin: 0px 17.0057142857px;
+  }
+  .mt-3 {
+    margin-top: 17.0057142857px;
+  }
+  .ml-3 {
+    margin-left: 17.0057142857px;
+  }
+  .mr-3 {
+    margin-right: 17.0057142857px;
+  }
+  .mb-3 {
+    margin-bottom: 17.0057142857px;
+  }
+  .p-4 {
+    padding: 22.6742857143px;
+  }
+  .py-4 {
+    padding: 22.6742857143px 0px;
+  }
+  .px-4 {
+    padding: 0px 4px;
+  }
+  .pt-4 {
+    padding-top: 22.6742857143px;
+  }
+  .pl-4 {
+    padding-left: 22.6742857143px;
+  }
+  .pr-4 {
+    padding-right: 22.6742857143px;
+  }
+  .pb-4 {
+    padding-bottom: 22.6742857143px;
+  }
+  .m-4 {
+    margin: 22.6742857143px;
+  }
+  .my-4 {
+    margin: 22.6742857143px 0px;
+  }
+  .mx-4 {
+    margin: 0px 22.6742857143px;
+  }
+  .mt-4 {
+    margin-top: 22.6742857143px;
+  }
+  .ml-4 {
+    margin-left: 22.6742857143px;
+  }
+  .mr-4 {
+    margin-right: 22.6742857143px;
+  }
+  .mb-4 {
+    margin-bottom: 22.6742857143px;
+  }
+  .p-5 {
+    padding: 28.3428571429px;
+  }
+  .py-5 {
+    padding: 28.3428571429px 0px;
+  }
+  .px-5 {
+    padding: 0px 5px;
+  }
+  .pt-5 {
+    padding-top: 28.3428571429px;
+  }
+  .pl-5 {
+    padding-left: 28.3428571429px;
+  }
+  .pr-5 {
+    padding-right: 28.3428571429px;
+  }
+  .pb-5 {
+    padding-bottom: 28.3428571429px;
+  }
+  .m-5 {
+    margin: 28.3428571429px;
+  }
+  .my-5 {
+    margin: 28.3428571429px 0px;
+  }
+  .mx-5 {
+    margin: 0px 28.3428571429px;
+  }
+  .mt-5 {
+    margin-top: 28.3428571429px;
+  }
+  .ml-5 {
+    margin-left: 28.3428571429px;
+  }
+  .mr-5 {
+    margin-right: 28.3428571429px;
+  }
+  .mb-5 {
+    margin-bottom: 28.3428571429px;
+  }
+  .p-6 {
+    padding: 34.0114285714px;
+  }
+  .py-6 {
+    padding: 34.0114285714px 0px;
+  }
+  .px-6 {
+    padding: 0px 6px;
+  }
+  .pt-6 {
+    padding-top: 34.0114285714px;
+  }
+  .pl-6 {
+    padding-left: 34.0114285714px;
+  }
+  .pr-6 {
+    padding-right: 34.0114285714px;
+  }
+  .pb-6 {
+    padding-bottom: 34.0114285714px;
+  }
+  .m-6 {
+    margin: 34.0114285714px;
+  }
+  .my-6 {
+    margin: 34.0114285714px 0px;
+  }
+  .mx-6 {
+    margin: 0px 34.0114285714px;
+  }
+  .mt-6 {
+    margin-top: 34.0114285714px;
+  }
+  .ml-6 {
+    margin-left: 34.0114285714px;
+  }
+  .mr-6 {
+    margin-right: 34.0114285714px;
+  }
+  .mb-6 {
+    margin-bottom: 34.0114285714px;
+  }
+  .p-7 {
+    padding: 39.68px;
+  }
+  .py-7 {
+    padding: 39.68px 0px;
+  }
+  .px-7 {
+    padding: 0px 7px;
+  }
+  .pt-7 {
+    padding-top: 39.68px;
+  }
+  .pl-7 {
+    padding-left: 39.68px;
+  }
+  .pr-7 {
+    padding-right: 39.68px;
+  }
+  .pb-7 {
+    padding-bottom: 39.68px;
+  }
+  .m-7 {
+    margin: 39.68px;
+  }
+  .my-7 {
+    margin: 39.68px 0px;
+  }
+  .mx-7 {
+    margin: 0px 39.68px;
+  }
+  .mt-7 {
+    margin-top: 39.68px;
+  }
+  .ml-7 {
+    margin-left: 39.68px;
+  }
+  .mr-7 {
+    margin-right: 39.68px;
+  }
+  .mb-7 {
+    margin-bottom: 39.68px;
+  }
+  .p-8 {
+    padding: 45.3485714286px;
+  }
+  .py-8 {
+    padding: 45.3485714286px 0px;
+  }
+  .px-8 {
+    padding: 0px 8px;
+  }
+  .pt-8 {
+    padding-top: 45.3485714286px;
+  }
+  .pl-8 {
+    padding-left: 45.3485714286px;
+  }
+  .pr-8 {
+    padding-right: 45.3485714286px;
+  }
+  .pb-8 {
+    padding-bottom: 45.3485714286px;
+  }
+  .m-8 {
+    margin: 45.3485714286px;
+  }
+  .my-8 {
+    margin: 45.3485714286px 0px;
+  }
+  .mx-8 {
+    margin: 0px 45.3485714286px;
+  }
+  .mt-8 {
+    margin-top: 45.3485714286px;
+  }
+  .ml-8 {
+    margin-left: 45.3485714286px;
+  }
+  .mr-8 {
+    margin-right: 45.3485714286px;
+  }
+  .mb-8 {
+    margin-bottom: 45.3485714286px;
+  }
+  .p-9 {
+    padding: 51.0171428571px;
+  }
+  .py-9 {
+    padding: 51.0171428571px 0px;
+  }
+  .px-9 {
+    padding: 0px 9px;
+  }
+  .pt-9 {
+    padding-top: 51.0171428571px;
+  }
+  .pl-9 {
+    padding-left: 51.0171428571px;
+  }
+  .pr-9 {
+    padding-right: 51.0171428571px;
+  }
+  .pb-9 {
+    padding-bottom: 51.0171428571px;
+  }
+  .m-9 {
+    margin: 51.0171428571px;
+  }
+  .my-9 {
+    margin: 51.0171428571px 0px;
+  }
+  .mx-9 {
+    margin: 0px 51.0171428571px;
+  }
+  .mt-9 {
+    margin-top: 51.0171428571px;
+  }
+  .ml-9 {
+    margin-left: 51.0171428571px;
+  }
+  .mr-9 {
+    margin-right: 51.0171428571px;
+  }
+  .mb-9 {
+    margin-bottom: 51.0171428571px;
+  }
+  .p-10 {
+    padding: 56.6857142857px;
+  }
+  .py-10 {
+    padding: 56.6857142857px 0px;
+  }
+  .px-10 {
+    padding: 0px 10px;
+  }
+  .pt-10 {
+    padding-top: 56.6857142857px;
+  }
+  .pl-10 {
+    padding-left: 56.6857142857px;
+  }
+  .pr-10 {
+    padding-right: 56.6857142857px;
+  }
+  .pb-10 {
+    padding-bottom: 56.6857142857px;
+  }
+  .m-10 {
+    margin: 56.6857142857px;
+  }
+  .my-10 {
+    margin: 56.6857142857px 0px;
+  }
+  .mx-10 {
+    margin: 0px 56.6857142857px;
+  }
+  .mt-10 {
+    margin-top: 56.6857142857px;
+  }
+  .ml-10 {
+    margin-left: 56.6857142857px;
+  }
+  .mr-10 {
+    margin-right: 56.6857142857px;
+  }
+  .mb-10 {
+    margin-bottom: 56.6857142857px;
+  }
+  .p-11 {
+    padding: 62.3542857143px;
+  }
+  .py-11 {
+    padding: 62.3542857143px 0px;
+  }
+  .px-11 {
+    padding: 0px 11px;
+  }
+  .pt-11 {
+    padding-top: 62.3542857143px;
+  }
+  .pl-11 {
+    padding-left: 62.3542857143px;
+  }
+  .pr-11 {
+    padding-right: 62.3542857143px;
+  }
+  .pb-11 {
+    padding-bottom: 62.3542857143px;
+  }
+  .m-11 {
+    margin: 62.3542857143px;
+  }
+  .my-11 {
+    margin: 62.3542857143px 0px;
+  }
+  .mx-11 {
+    margin: 0px 62.3542857143px;
+  }
+  .mt-11 {
+    margin-top: 62.3542857143px;
+  }
+  .ml-11 {
+    margin-left: 62.3542857143px;
+  }
+  .mr-11 {
+    margin-right: 62.3542857143px;
+  }
+  .mb-11 {
+    margin-bottom: 62.3542857143px;
+  }
+  .p-12 {
+    padding: 68.0228571429px;
+  }
+  .py-12 {
+    padding: 68.0228571429px 0px;
+  }
+  .px-12 {
+    padding: 0px 12px;
+  }
+  .pt-12 {
+    padding-top: 68.0228571429px;
+  }
+  .pl-12 {
+    padding-left: 68.0228571429px;
+  }
+  .pr-12 {
+    padding-right: 68.0228571429px;
+  }
+  .pb-12 {
+    padding-bottom: 68.0228571429px;
+  }
+  .m-12 {
+    margin: 68.0228571429px;
+  }
+  .my-12 {
+    margin: 68.0228571429px 0px;
+  }
+  .mx-12 {
+    margin: 0px 68.0228571429px;
+  }
+  .mt-12 {
+    margin-top: 68.0228571429px;
+  }
+  .ml-12 {
+    margin-left: 68.0228571429px;
+  }
+  .mr-12 {
+    margin-right: 68.0228571429px;
+  }
+  .mb-12 {
+    margin-bottom: 68.0228571429px;
+  }
+  .p-13 {
+    padding: 73.6914285714px;
+  }
+  .py-13 {
+    padding: 73.6914285714px 0px;
+  }
+  .px-13 {
+    padding: 0px 13px;
+  }
+  .pt-13 {
+    padding-top: 73.6914285714px;
+  }
+  .pl-13 {
+    padding-left: 73.6914285714px;
+  }
+  .pr-13 {
+    padding-right: 73.6914285714px;
+  }
+  .pb-13 {
+    padding-bottom: 73.6914285714px;
+  }
+  .m-13 {
+    margin: 73.6914285714px;
+  }
+  .my-13 {
+    margin: 73.6914285714px 0px;
+  }
+  .mx-13 {
+    margin: 0px 73.6914285714px;
+  }
+  .mt-13 {
+    margin-top: 73.6914285714px;
+  }
+  .ml-13 {
+    margin-left: 73.6914285714px;
+  }
+  .mr-13 {
+    margin-right: 73.6914285714px;
+  }
+  .mb-13 {
+    margin-bottom: 73.6914285714px;
+  }
+  .p-14 {
+    padding: 79.36px;
+  }
+  .py-14 {
+    padding: 79.36px 0px;
+  }
+  .px-14 {
+    padding: 0px 14px;
+  }
+  .pt-14 {
+    padding-top: 79.36px;
+  }
+  .pl-14 {
+    padding-left: 79.36px;
+  }
+  .pr-14 {
+    padding-right: 79.36px;
+  }
+  .pb-14 {
+    padding-bottom: 79.36px;
+  }
+  .m-14 {
+    margin: 79.36px;
+  }
+  .my-14 {
+    margin: 79.36px 0px;
+  }
+  .mx-14 {
+    margin: 0px 79.36px;
+  }
+  .mt-14 {
+    margin-top: 79.36px;
+  }
+  .ml-14 {
+    margin-left: 79.36px;
+  }
+  .mr-14 {
+    margin-right: 79.36px;
+  }
+  .mb-14 {
+    margin-bottom: 79.36px;
+  }
+  .p-15 {
+    padding: 85.0285714286px;
+  }
+  .py-15 {
+    padding: 85.0285714286px 0px;
+  }
+  .px-15 {
+    padding: 0px 15px;
+  }
+  .pt-15 {
+    padding-top: 85.0285714286px;
+  }
+  .pl-15 {
+    padding-left: 85.0285714286px;
+  }
+  .pr-15 {
+    padding-right: 85.0285714286px;
+  }
+  .pb-15 {
+    padding-bottom: 85.0285714286px;
+  }
+  .m-15 {
+    margin: 85.0285714286px;
+  }
+  .my-15 {
+    margin: 85.0285714286px 0px;
+  }
+  .mx-15 {
+    margin: 0px 85.0285714286px;
+  }
+  .mt-15 {
+    margin-top: 85.0285714286px;
+  }
+  .ml-15 {
+    margin-left: 85.0285714286px;
+  }
+  .mr-15 {
+    margin-right: 85.0285714286px;
+  }
+  .mb-15 {
+    margin-bottom: 85.0285714286px;
+  }
+}
+@media all and (min-width: 1200px) {
+  .p-1 {
+    padding: 6.8571428571px;
+  }
+  .py-1 {
+    padding: 6.8571428571px 0px;
+  }
+  .px-1 {
+    padding: 0px 1px;
+  }
+  .pt-1 {
+    padding-top: 6.8571428571px;
+  }
+  .pl-1 {
+    padding-left: 6.8571428571px;
+  }
+  .pr-1 {
+    padding-right: 6.8571428571px;
+  }
+  .pb-1 {
+    padding-bottom: 6.8571428571px;
+  }
+  .m-1 {
+    margin: 6.8571428571px;
+  }
+  .my-1 {
+    margin: 6.8571428571px 0px;
+  }
+  .mx-1 {
+    margin: 0px 6.8571428571px;
+  }
+  .mt-1 {
+    margin-top: 6.8571428571px;
+  }
+  .ml-1 {
+    margin-left: 6.8571428571px;
+  }
+  .mr-1 {
+    margin-right: 6.8571428571px;
+  }
+  .mb-1 {
+    margin-bottom: 6.8571428571px;
+  }
+  .p-2 {
+    padding: 13.7142857143px;
+  }
+  .py-2 {
+    padding: 13.7142857143px 0px;
+  }
+  .px-2 {
+    padding: 0px 2px;
+  }
+  .pt-2 {
+    padding-top: 13.7142857143px;
+  }
+  .pl-2 {
+    padding-left: 13.7142857143px;
+  }
+  .pr-2 {
+    padding-right: 13.7142857143px;
+  }
+  .pb-2 {
+    padding-bottom: 13.7142857143px;
+  }
+  .m-2 {
+    margin: 13.7142857143px;
+  }
+  .my-2 {
+    margin: 13.7142857143px 0px;
+  }
+  .mx-2 {
+    margin: 0px 13.7142857143px;
+  }
+  .mt-2 {
+    margin-top: 13.7142857143px;
+  }
+  .ml-2 {
+    margin-left: 13.7142857143px;
+  }
+  .mr-2 {
+    margin-right: 13.7142857143px;
+  }
+  .mb-2 {
+    margin-bottom: 13.7142857143px;
+  }
+  .p-3 {
+    padding: 20.5714285714px;
+  }
+  .py-3 {
+    padding: 20.5714285714px 0px;
+  }
+  .px-3 {
+    padding: 0px 3px;
+  }
+  .pt-3 {
+    padding-top: 20.5714285714px;
+  }
+  .pl-3 {
+    padding-left: 20.5714285714px;
+  }
+  .pr-3 {
+    padding-right: 20.5714285714px;
+  }
+  .pb-3 {
+    padding-bottom: 20.5714285714px;
+  }
+  .m-3 {
+    margin: 20.5714285714px;
+  }
+  .my-3 {
+    margin: 20.5714285714px 0px;
+  }
+  .mx-3 {
+    margin: 0px 20.5714285714px;
+  }
+  .mt-3 {
+    margin-top: 20.5714285714px;
+  }
+  .ml-3 {
+    margin-left: 20.5714285714px;
+  }
+  .mr-3 {
+    margin-right: 20.5714285714px;
+  }
+  .mb-3 {
+    margin-bottom: 20.5714285714px;
+  }
+  .p-4 {
+    padding: 27.4285714286px;
+  }
+  .py-4 {
+    padding: 27.4285714286px 0px;
+  }
+  .px-4 {
+    padding: 0px 4px;
+  }
+  .pt-4 {
+    padding-top: 27.4285714286px;
+  }
+  .pl-4 {
+    padding-left: 27.4285714286px;
+  }
+  .pr-4 {
+    padding-right: 27.4285714286px;
+  }
+  .pb-4 {
+    padding-bottom: 27.4285714286px;
+  }
+  .m-4 {
+    margin: 27.4285714286px;
+  }
+  .my-4 {
+    margin: 27.4285714286px 0px;
+  }
+  .mx-4 {
+    margin: 0px 27.4285714286px;
+  }
+  .mt-4 {
+    margin-top: 27.4285714286px;
+  }
+  .ml-4 {
+    margin-left: 27.4285714286px;
+  }
+  .mr-4 {
+    margin-right: 27.4285714286px;
+  }
+  .mb-4 {
+    margin-bottom: 27.4285714286px;
+  }
+  .p-5 {
+    padding: 34.2857142857px;
+  }
+  .py-5 {
+    padding: 34.2857142857px 0px;
+  }
+  .px-5 {
+    padding: 0px 5px;
+  }
+  .pt-5 {
+    padding-top: 34.2857142857px;
+  }
+  .pl-5 {
+    padding-left: 34.2857142857px;
+  }
+  .pr-5 {
+    padding-right: 34.2857142857px;
+  }
+  .pb-5 {
+    padding-bottom: 34.2857142857px;
+  }
+  .m-5 {
+    margin: 34.2857142857px;
+  }
+  .my-5 {
+    margin: 34.2857142857px 0px;
+  }
+  .mx-5 {
+    margin: 0px 34.2857142857px;
+  }
+  .mt-5 {
+    margin-top: 34.2857142857px;
+  }
+  .ml-5 {
+    margin-left: 34.2857142857px;
+  }
+  .mr-5 {
+    margin-right: 34.2857142857px;
+  }
+  .mb-5 {
+    margin-bottom: 34.2857142857px;
+  }
+  .p-6 {
+    padding: 41.1428571429px;
+  }
+  .py-6 {
+    padding: 41.1428571429px 0px;
+  }
+  .px-6 {
+    padding: 0px 6px;
+  }
+  .pt-6 {
+    padding-top: 41.1428571429px;
+  }
+  .pl-6 {
+    padding-left: 41.1428571429px;
+  }
+  .pr-6 {
+    padding-right: 41.1428571429px;
+  }
+  .pb-6 {
+    padding-bottom: 41.1428571429px;
+  }
+  .m-6 {
+    margin: 41.1428571429px;
+  }
+  .my-6 {
+    margin: 41.1428571429px 0px;
+  }
+  .mx-6 {
+    margin: 0px 41.1428571429px;
+  }
+  .mt-6 {
+    margin-top: 41.1428571429px;
+  }
+  .ml-6 {
+    margin-left: 41.1428571429px;
+  }
+  .mr-6 {
+    margin-right: 41.1428571429px;
+  }
+  .mb-6 {
+    margin-bottom: 41.1428571429px;
+  }
+  .p-7 {
+    padding: 48px;
+  }
+  .py-7 {
+    padding: 48px 0px;
+  }
+  .px-7 {
+    padding: 0px 7px;
+  }
+  .pt-7 {
+    padding-top: 48px;
+  }
+  .pl-7 {
+    padding-left: 48px;
+  }
+  .pr-7 {
+    padding-right: 48px;
+  }
+  .pb-7 {
+    padding-bottom: 48px;
+  }
+  .m-7 {
+    margin: 48px;
+  }
+  .my-7 {
+    margin: 48px 0px;
+  }
+  .mx-7 {
+    margin: 0px 48px;
+  }
+  .mt-7 {
+    margin-top: 48px;
+  }
+  .ml-7 {
+    margin-left: 48px;
+  }
+  .mr-7 {
+    margin-right: 48px;
+  }
+  .mb-7 {
+    margin-bottom: 48px;
+  }
+  .p-8 {
+    padding: 54.8571428571px;
+  }
+  .py-8 {
+    padding: 54.8571428571px 0px;
+  }
+  .px-8 {
+    padding: 0px 8px;
+  }
+  .pt-8 {
+    padding-top: 54.8571428571px;
+  }
+  .pl-8 {
+    padding-left: 54.8571428571px;
+  }
+  .pr-8 {
+    padding-right: 54.8571428571px;
+  }
+  .pb-8 {
+    padding-bottom: 54.8571428571px;
+  }
+  .m-8 {
+    margin: 54.8571428571px;
+  }
+  .my-8 {
+    margin: 54.8571428571px 0px;
+  }
+  .mx-8 {
+    margin: 0px 54.8571428571px;
+  }
+  .mt-8 {
+    margin-top: 54.8571428571px;
+  }
+  .ml-8 {
+    margin-left: 54.8571428571px;
+  }
+  .mr-8 {
+    margin-right: 54.8571428571px;
+  }
+  .mb-8 {
+    margin-bottom: 54.8571428571px;
+  }
+  .p-9 {
+    padding: 61.7142857143px;
+  }
+  .py-9 {
+    padding: 61.7142857143px 0px;
+  }
+  .px-9 {
+    padding: 0px 9px;
+  }
+  .pt-9 {
+    padding-top: 61.7142857143px;
+  }
+  .pl-9 {
+    padding-left: 61.7142857143px;
+  }
+  .pr-9 {
+    padding-right: 61.7142857143px;
+  }
+  .pb-9 {
+    padding-bottom: 61.7142857143px;
+  }
+  .m-9 {
+    margin: 61.7142857143px;
+  }
+  .my-9 {
+    margin: 61.7142857143px 0px;
+  }
+  .mx-9 {
+    margin: 0px 61.7142857143px;
+  }
+  .mt-9 {
+    margin-top: 61.7142857143px;
+  }
+  .ml-9 {
+    margin-left: 61.7142857143px;
+  }
+  .mr-9 {
+    margin-right: 61.7142857143px;
+  }
+  .mb-9 {
+    margin-bottom: 61.7142857143px;
+  }
+  .p-10 {
+    padding: 68.5714285714px;
+  }
+  .py-10 {
+    padding: 68.5714285714px 0px;
+  }
+  .px-10 {
+    padding: 0px 10px;
+  }
+  .pt-10 {
+    padding-top: 68.5714285714px;
+  }
+  .pl-10 {
+    padding-left: 68.5714285714px;
+  }
+  .pr-10 {
+    padding-right: 68.5714285714px;
+  }
+  .pb-10 {
+    padding-bottom: 68.5714285714px;
+  }
+  .m-10 {
+    margin: 68.5714285714px;
+  }
+  .my-10 {
+    margin: 68.5714285714px 0px;
+  }
+  .mx-10 {
+    margin: 0px 68.5714285714px;
+  }
+  .mt-10 {
+    margin-top: 68.5714285714px;
+  }
+  .ml-10 {
+    margin-left: 68.5714285714px;
+  }
+  .mr-10 {
+    margin-right: 68.5714285714px;
+  }
+  .mb-10 {
+    margin-bottom: 68.5714285714px;
+  }
+  .p-11 {
+    padding: 75.4285714286px;
+  }
+  .py-11 {
+    padding: 75.4285714286px 0px;
+  }
+  .px-11 {
+    padding: 0px 11px;
+  }
+  .pt-11 {
+    padding-top: 75.4285714286px;
+  }
+  .pl-11 {
+    padding-left: 75.4285714286px;
+  }
+  .pr-11 {
+    padding-right: 75.4285714286px;
+  }
+  .pb-11 {
+    padding-bottom: 75.4285714286px;
+  }
+  .m-11 {
+    margin: 75.4285714286px;
+  }
+  .my-11 {
+    margin: 75.4285714286px 0px;
+  }
+  .mx-11 {
+    margin: 0px 75.4285714286px;
+  }
+  .mt-11 {
+    margin-top: 75.4285714286px;
+  }
+  .ml-11 {
+    margin-left: 75.4285714286px;
+  }
+  .mr-11 {
+    margin-right: 75.4285714286px;
+  }
+  .mb-11 {
+    margin-bottom: 75.4285714286px;
+  }
+  .p-12 {
+    padding: 82.2857142857px;
+  }
+  .py-12 {
+    padding: 82.2857142857px 0px;
+  }
+  .px-12 {
+    padding: 0px 12px;
+  }
+  .pt-12 {
+    padding-top: 82.2857142857px;
+  }
+  .pl-12 {
+    padding-left: 82.2857142857px;
+  }
+  .pr-12 {
+    padding-right: 82.2857142857px;
+  }
+  .pb-12 {
+    padding-bottom: 82.2857142857px;
+  }
+  .m-12 {
+    margin: 82.2857142857px;
+  }
+  .my-12 {
+    margin: 82.2857142857px 0px;
+  }
+  .mx-12 {
+    margin: 0px 82.2857142857px;
+  }
+  .mt-12 {
+    margin-top: 82.2857142857px;
+  }
+  .ml-12 {
+    margin-left: 82.2857142857px;
+  }
+  .mr-12 {
+    margin-right: 82.2857142857px;
+  }
+  .mb-12 {
+    margin-bottom: 82.2857142857px;
+  }
+  .p-13 {
+    padding: 89.1428571429px;
+  }
+  .py-13 {
+    padding: 89.1428571429px 0px;
+  }
+  .px-13 {
+    padding: 0px 13px;
+  }
+  .pt-13 {
+    padding-top: 89.1428571429px;
+  }
+  .pl-13 {
+    padding-left: 89.1428571429px;
+  }
+  .pr-13 {
+    padding-right: 89.1428571429px;
+  }
+  .pb-13 {
+    padding-bottom: 89.1428571429px;
+  }
+  .m-13 {
+    margin: 89.1428571429px;
+  }
+  .my-13 {
+    margin: 89.1428571429px 0px;
+  }
+  .mx-13 {
+    margin: 0px 89.1428571429px;
+  }
+  .mt-13 {
+    margin-top: 89.1428571429px;
+  }
+  .ml-13 {
+    margin-left: 89.1428571429px;
+  }
+  .mr-13 {
+    margin-right: 89.1428571429px;
+  }
+  .mb-13 {
+    margin-bottom: 89.1428571429px;
+  }
+  .p-14 {
+    padding: 96px;
+  }
+  .py-14 {
+    padding: 96px 0px;
+  }
+  .px-14 {
+    padding: 0px 14px;
+  }
+  .pt-14 {
+    padding-top: 96px;
+  }
+  .pl-14 {
+    padding-left: 96px;
+  }
+  .pr-14 {
+    padding-right: 96px;
+  }
+  .pb-14 {
+    padding-bottom: 96px;
+  }
+  .m-14 {
+    margin: 96px;
+  }
+  .my-14 {
+    margin: 96px 0px;
+  }
+  .mx-14 {
+    margin: 0px 96px;
+  }
+  .mt-14 {
+    margin-top: 96px;
+  }
+  .ml-14 {
+    margin-left: 96px;
+  }
+  .mr-14 {
+    margin-right: 96px;
+  }
+  .mb-14 {
+    margin-bottom: 96px;
+  }
+  .p-15 {
+    padding: 102.8571428571px;
+  }
+  .py-15 {
+    padding: 102.8571428571px 0px;
+  }
+  .px-15 {
+    padding: 0px 15px;
+  }
+  .pt-15 {
+    padding-top: 102.8571428571px;
+  }
+  .pl-15 {
+    padding-left: 102.8571428571px;
+  }
+  .pr-15 {
+    padding-right: 102.8571428571px;
+  }
+  .pb-15 {
+    padding-bottom: 102.8571428571px;
+  }
+  .m-15 {
+    margin: 102.8571428571px;
+  }
+  .my-15 {
+    margin: 102.8571428571px 0px;
+  }
+  .mx-15 {
+    margin: 0px 102.8571428571px;
+  }
+  .mt-15 {
+    margin-top: 102.8571428571px;
+  }
+  .ml-15 {
+    margin-left: 102.8571428571px;
+  }
+  .mr-15 {
+    margin-right: 102.8571428571px;
+  }
+  .mb-15 {
+    margin-bottom: 102.8571428571px;
+  }
+}
+@media all and (min-width: 1400px) {
+  .p-1 {
+    padding: 8px;
+  }
+  .py-1 {
+    padding: 8px 0px;
+  }
+  .px-1 {
+    padding: 0px 1px;
+  }
+  .pt-1 {
+    padding-top: 8px;
+  }
+  .pl-1 {
+    padding-left: 8px;
+  }
+  .pr-1 {
+    padding-right: 8px;
+  }
+  .pb-1 {
+    padding-bottom: 8px;
+  }
+  .m-1 {
+    margin: 8px;
+  }
+  .my-1 {
+    margin: 8px 0px;
+  }
+  .mx-1 {
+    margin: 0px 8px;
+  }
+  .mt-1 {
+    margin-top: 8px;
+  }
+  .ml-1 {
+    margin-left: 8px;
+  }
+  .mr-1 {
+    margin-right: 8px;
+  }
+  .mb-1 {
+    margin-bottom: 8px;
+  }
+  .p-2 {
+    padding: 16px;
+  }
+  .py-2 {
+    padding: 16px 0px;
+  }
+  .px-2 {
+    padding: 0px 2px;
+  }
+  .pt-2 {
+    padding-top: 16px;
+  }
+  .pl-2 {
+    padding-left: 16px;
+  }
+  .pr-2 {
+    padding-right: 16px;
+  }
+  .pb-2 {
+    padding-bottom: 16px;
+  }
+  .m-2 {
+    margin: 16px;
+  }
+  .my-2 {
+    margin: 16px 0px;
+  }
+  .mx-2 {
+    margin: 0px 16px;
+  }
+  .mt-2 {
+    margin-top: 16px;
+  }
+  .ml-2 {
+    margin-left: 16px;
+  }
+  .mr-2 {
+    margin-right: 16px;
+  }
+  .mb-2 {
+    margin-bottom: 16px;
+  }
+  .p-3 {
+    padding: 24px;
+  }
+  .py-3 {
+    padding: 24px 0px;
+  }
+  .px-3 {
+    padding: 0px 3px;
+  }
+  .pt-3 {
+    padding-top: 24px;
+  }
+  .pl-3 {
+    padding-left: 24px;
+  }
+  .pr-3 {
+    padding-right: 24px;
+  }
+  .pb-3 {
+    padding-bottom: 24px;
+  }
+  .m-3 {
+    margin: 24px;
+  }
+  .my-3 {
+    margin: 24px 0px;
+  }
+  .mx-3 {
+    margin: 0px 24px;
+  }
+  .mt-3 {
+    margin-top: 24px;
+  }
+  .ml-3 {
+    margin-left: 24px;
+  }
+  .mr-3 {
+    margin-right: 24px;
+  }
+  .mb-3 {
+    margin-bottom: 24px;
+  }
+  .p-4 {
+    padding: 32px;
+  }
+  .py-4 {
+    padding: 32px 0px;
+  }
+  .px-4 {
+    padding: 0px 4px;
+  }
+  .pt-4 {
+    padding-top: 32px;
+  }
+  .pl-4 {
+    padding-left: 32px;
+  }
+  .pr-4 {
+    padding-right: 32px;
+  }
+  .pb-4 {
+    padding-bottom: 32px;
+  }
+  .m-4 {
+    margin: 32px;
+  }
+  .my-4 {
+    margin: 32px 0px;
+  }
+  .mx-4 {
+    margin: 0px 32px;
+  }
+  .mt-4 {
+    margin-top: 32px;
+  }
+  .ml-4 {
+    margin-left: 32px;
+  }
+  .mr-4 {
+    margin-right: 32px;
+  }
+  .mb-4 {
+    margin-bottom: 32px;
+  }
+  .p-5 {
+    padding: 40px;
+  }
+  .py-5 {
+    padding: 40px 0px;
+  }
+  .px-5 {
+    padding: 0px 5px;
+  }
+  .pt-5 {
+    padding-top: 40px;
+  }
+  .pl-5 {
+    padding-left: 40px;
+  }
+  .pr-5 {
+    padding-right: 40px;
+  }
+  .pb-5 {
+    padding-bottom: 40px;
+  }
+  .m-5 {
+    margin: 40px;
+  }
+  .my-5 {
+    margin: 40px 0px;
+  }
+  .mx-5 {
+    margin: 0px 40px;
+  }
+  .mt-5 {
+    margin-top: 40px;
+  }
+  .ml-5 {
+    margin-left: 40px;
+  }
+  .mr-5 {
+    margin-right: 40px;
+  }
+  .mb-5 {
+    margin-bottom: 40px;
+  }
+  .p-6 {
+    padding: 48px;
+  }
+  .py-6 {
+    padding: 48px 0px;
+  }
+  .px-6 {
+    padding: 0px 6px;
+  }
+  .pt-6 {
+    padding-top: 48px;
+  }
+  .pl-6 {
+    padding-left: 48px;
+  }
+  .pr-6 {
+    padding-right: 48px;
+  }
+  .pb-6 {
+    padding-bottom: 48px;
+  }
+  .m-6 {
+    margin: 48px;
+  }
+  .my-6 {
+    margin: 48px 0px;
+  }
+  .mx-6 {
+    margin: 0px 48px;
+  }
+  .mt-6 {
+    margin-top: 48px;
+  }
+  .ml-6 {
+    margin-left: 48px;
+  }
+  .mr-6 {
+    margin-right: 48px;
+  }
+  .mb-6 {
+    margin-bottom: 48px;
+  }
+  .p-7 {
+    padding: 56px;
+  }
+  .py-7 {
+    padding: 56px 0px;
+  }
+  .px-7 {
+    padding: 0px 7px;
+  }
+  .pt-7 {
+    padding-top: 56px;
+  }
+  .pl-7 {
+    padding-left: 56px;
+  }
+  .pr-7 {
+    padding-right: 56px;
+  }
+  .pb-7 {
+    padding-bottom: 56px;
+  }
+  .m-7 {
+    margin: 56px;
+  }
+  .my-7 {
+    margin: 56px 0px;
+  }
+  .mx-7 {
+    margin: 0px 56px;
+  }
+  .mt-7 {
+    margin-top: 56px;
+  }
+  .ml-7 {
+    margin-left: 56px;
+  }
+  .mr-7 {
+    margin-right: 56px;
+  }
+  .mb-7 {
+    margin-bottom: 56px;
+  }
+  .p-8 {
+    padding: 64px;
+  }
+  .py-8 {
+    padding: 64px 0px;
+  }
+  .px-8 {
+    padding: 0px 8px;
+  }
+  .pt-8 {
+    padding-top: 64px;
+  }
+  .pl-8 {
+    padding-left: 64px;
+  }
+  .pr-8 {
+    padding-right: 64px;
+  }
+  .pb-8 {
+    padding-bottom: 64px;
+  }
+  .m-8 {
+    margin: 64px;
+  }
+  .my-8 {
+    margin: 64px 0px;
+  }
+  .mx-8 {
+    margin: 0px 64px;
+  }
+  .mt-8 {
+    margin-top: 64px;
+  }
+  .ml-8 {
+    margin-left: 64px;
+  }
+  .mr-8 {
+    margin-right: 64px;
+  }
+  .mb-8 {
+    margin-bottom: 64px;
+  }
+  .p-9 {
+    padding: 72px;
+  }
+  .py-9 {
+    padding: 72px 0px;
+  }
+  .px-9 {
+    padding: 0px 9px;
+  }
+  .pt-9 {
+    padding-top: 72px;
+  }
+  .pl-9 {
+    padding-left: 72px;
+  }
+  .pr-9 {
+    padding-right: 72px;
+  }
+  .pb-9 {
+    padding-bottom: 72px;
+  }
+  .m-9 {
+    margin: 72px;
+  }
+  .my-9 {
+    margin: 72px 0px;
+  }
+  .mx-9 {
+    margin: 0px 72px;
+  }
+  .mt-9 {
+    margin-top: 72px;
+  }
+  .ml-9 {
+    margin-left: 72px;
+  }
+  .mr-9 {
+    margin-right: 72px;
+  }
+  .mb-9 {
+    margin-bottom: 72px;
+  }
+  .p-10 {
+    padding: 80px;
+  }
+  .py-10 {
+    padding: 80px 0px;
+  }
+  .px-10 {
+    padding: 0px 10px;
+  }
+  .pt-10 {
+    padding-top: 80px;
+  }
+  .pl-10 {
+    padding-left: 80px;
+  }
+  .pr-10 {
+    padding-right: 80px;
+  }
+  .pb-10 {
+    padding-bottom: 80px;
+  }
+  .m-10 {
+    margin: 80px;
+  }
+  .my-10 {
+    margin: 80px 0px;
+  }
+  .mx-10 {
+    margin: 0px 80px;
+  }
+  .mt-10 {
+    margin-top: 80px;
+  }
+  .ml-10 {
+    margin-left: 80px;
+  }
+  .mr-10 {
+    margin-right: 80px;
+  }
+  .mb-10 {
+    margin-bottom: 80px;
+  }
+  .p-11 {
+    padding: 88px;
+  }
+  .py-11 {
+    padding: 88px 0px;
+  }
+  .px-11 {
+    padding: 0px 11px;
+  }
+  .pt-11 {
+    padding-top: 88px;
+  }
+  .pl-11 {
+    padding-left: 88px;
+  }
+  .pr-11 {
+    padding-right: 88px;
+  }
+  .pb-11 {
+    padding-bottom: 88px;
+  }
+  .m-11 {
+    margin: 88px;
+  }
+  .my-11 {
+    margin: 88px 0px;
+  }
+  .mx-11 {
+    margin: 0px 88px;
+  }
+  .mt-11 {
+    margin-top: 88px;
+  }
+  .ml-11 {
+    margin-left: 88px;
+  }
+  .mr-11 {
+    margin-right: 88px;
+  }
+  .mb-11 {
+    margin-bottom: 88px;
+  }
+  .p-12 {
+    padding: 96px;
+  }
+  .py-12 {
+    padding: 96px 0px;
+  }
+  .px-12 {
+    padding: 0px 12px;
+  }
+  .pt-12 {
+    padding-top: 96px;
+  }
+  .pl-12 {
+    padding-left: 96px;
+  }
+  .pr-12 {
+    padding-right: 96px;
+  }
+  .pb-12 {
+    padding-bottom: 96px;
+  }
+  .m-12 {
+    margin: 96px;
+  }
+  .my-12 {
+    margin: 96px 0px;
+  }
+  .mx-12 {
+    margin: 0px 96px;
+  }
+  .mt-12 {
+    margin-top: 96px;
+  }
+  .ml-12 {
+    margin-left: 96px;
+  }
+  .mr-12 {
+    margin-right: 96px;
+  }
+  .mb-12 {
+    margin-bottom: 96px;
+  }
+  .p-13 {
+    padding: 104px;
+  }
+  .py-13 {
+    padding: 104px 0px;
+  }
+  .px-13 {
+    padding: 0px 13px;
+  }
+  .pt-13 {
+    padding-top: 104px;
+  }
+  .pl-13 {
+    padding-left: 104px;
+  }
+  .pr-13 {
+    padding-right: 104px;
+  }
+  .pb-13 {
+    padding-bottom: 104px;
+  }
+  .m-13 {
+    margin: 104px;
+  }
+  .my-13 {
+    margin: 104px 0px;
+  }
+  .mx-13 {
+    margin: 0px 104px;
+  }
+  .mt-13 {
+    margin-top: 104px;
+  }
+  .ml-13 {
+    margin-left: 104px;
+  }
+  .mr-13 {
+    margin-right: 104px;
+  }
+  .mb-13 {
+    margin-bottom: 104px;
+  }
+  .p-14 {
+    padding: 112px;
+  }
+  .py-14 {
+    padding: 112px 0px;
+  }
+  .px-14 {
+    padding: 0px 14px;
+  }
+  .pt-14 {
+    padding-top: 112px;
+  }
+  .pl-14 {
+    padding-left: 112px;
+  }
+  .pr-14 {
+    padding-right: 112px;
+  }
+  .pb-14 {
+    padding-bottom: 112px;
+  }
+  .m-14 {
+    margin: 112px;
+  }
+  .my-14 {
+    margin: 112px 0px;
+  }
+  .mx-14 {
+    margin: 0px 112px;
+  }
+  .mt-14 {
+    margin-top: 112px;
+  }
+  .ml-14 {
+    margin-left: 112px;
+  }
+  .mr-14 {
+    margin-right: 112px;
+  }
+  .mb-14 {
+    margin-bottom: 112px;
+  }
+  .p-15 {
+    padding: 120px;
+  }
+  .py-15 {
+    padding: 120px 0px;
+  }
+  .px-15 {
+    padding: 0px 15px;
+  }
+  .pt-15 {
+    padding-top: 120px;
+  }
+  .pl-15 {
+    padding-left: 120px;
+  }
+  .pr-15 {
+    padding-right: 120px;
+  }
+  .pb-15 {
+    padding-bottom: 120px;
+  }
+  .m-15 {
+    margin: 120px;
+  }
+  .my-15 {
+    margin: 120px 0px;
+  }
+  .mx-15 {
+    margin: 0px 120px;
+  }
+  .mt-15 {
+    margin-top: 120px;
+  }
+  .ml-15 {
+    margin-left: 120px;
+  }
+  .mr-15 {
+    margin-right: 120px;
+  }
+  .mb-15 {
+    margin-bottom: 120px;
+  }
+}
+html,
+body {
+  margin: 0px;
+  padding: 0px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+main {
+  display: block;
+  width: 100%;
+}
+
+@media all and (min-width: 1400px) {
+  .container {
+    max-width: 1170px;
+  }
+}
+.btn {
+  padding: 10px 30px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+.btn-primary {
+  background: #f60;
+  color: #fff;
+}
+.btn-primary:hover {
+  background: #000;
+}
+.btn-outlined {
+  background: transparent;
+  border: 1px solid #ebeaed;
+  border-radius: 100px;
+}
+
+.section-title {
+  font-family: "Ageo", sans-serif;
+  text-align: center;
+  font-style: normal;
+}
+.section-title h2 {
+  display: block;
+  width: 100%;
+  color: #8a898e;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 28.5px; /* 203.571% */
+  letter-spacing: 6.3px;
+}
+.section-title h3 {
+  display: block;
+  color: #0b1b35;
+  font-size: 40px;
+  line-height: 1.3;
+}
+@media all and (min-width: 1200px) {
+  .section-title h3 {
+    margin-top: 20px;
+    font-size: 52px;
+  }
+}
+.section-title h3 {
+  font-weight: 700;
+}
+
+.header {
+  display: block;
+  width: 100%;
+  font-family: "Ageo", sans-serif;
+  color: #000;
+  position: relative;
+  z-index: 10;
+}
+.header .navbar-brand {
+  max-width: 180px;
+}
+@media all and (min-width: 768px) {
+  .header .navbar-brand {
+    max-width: auto;
+  }
+}
+@media all and (min-width: 1200px) {
+  .header .navbar-nav {
+    gap: 40px;
+  }
+  .header .navbar-nav.second {
+    gap: 10px;
+  }
+}
+.header .navbar .nav-link {
+  font-size: 18px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 28.5px;
+}
+.header .navbar .btn {
+  width: auto;
+  margin: 0px;
+  margin-left: -5px !important;
+}
+@media all and (min-width: 1200px) {
+  .header .navbar .btn {
+    margin: 0px !important;
+  }
+}
+
+.footer {
+  display: block;
+  width: 100%;
+  font-family: "DM Sans", sans-serif;
+  margin-bottom: 40px;
+}
+.footer-top {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+@media all and (min-width: 992px) {
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+.footer-top .top-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: var(--Colors-Heading, #1e0e62);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+@media all and (min-width: 992px) {
+  .footer-top .top-left {
+    margin-bottom: 0px;
+    flex-direction: row;
+  }
+}
+.footer-top .top-right {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+@media all and (min-width: 992px) {
+  .footer-top .top-right {
+    flex-direction: row;
+  }
+}
+.footer-top .top-right li a {
+  color: var(--Colors-Heading, #1e0e62);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  display: block;
+  text-decoration: none;
+}
+.footer-bottom {
+  width: 100%;
+  display: block;
+  border-top: 2px solid #ebeaed;
+  color: var(--Colors-Text, rgba(21, 20, 57, 0.4));
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  padding-top: 25px;
+  margin-top: 25px;
+}
+@media all and (min-width: 992px) {
+  .footer-bottom {
+    margin-top: 50px;
+    padding-top: 50px;
+  }
+}
+
+.hero-section {
+  display: block;
+  width: 100%;
+}
+.hero-section .info {
+  margin-top: 30px;
+}
+@media all and (min-width: 1200px) {
+  .hero-section .info {
+    margin-top: -100px;
+  }
+}
+.hero-section .info {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 30px;
+}
+.hero-section .info .nav-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  display: inline-flex;
+  margin: auto;
+}
+@media all and (min-width: 768px) {
+  .hero-section .info .nav-area {
+    flex-direction: row;
+  }
+}
+@media all and (min-width: 992px) {
+  .hero-section .info .nav-area {
+    margin-left: 0;
+  }
+}
+.hero-section .info .nav-area {
+  gap: 30px;
+}
+.hero-section .info .nav-area .play-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+  color: #000;
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28.5px; /* 158.333% */
+}
+.hero-section .img-icon1 {
+  position: absolute;
+  left: -20px;
+  top: 0px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px 0px #ddd;
+  z-index: -1;
+  display: none;
+  animation: animation-horizontalmove 3s linear infinite alternate;
+}
+@media all and (min-width: 992px) {
+  .hero-section .img-icon1 {
+    display: block;
+  }
+}
+.hero-section .img-icon2 {
+  position: absolute;
+  left: -10px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px 0px #ddd;
+  z-index: -1;
+  display: none;
+  animation: animation-verticalmove 2s linear infinite alternate;
+}
+@media all and (min-width: 992px) {
+  .hero-section .img-icon2 {
+    display: block;
+  }
+}
+.hero-section .hero-img {
+  transform: scale(1.3) translateY(0px) translateX(10px);
+  margin-top: 10px;
+  display: block;
+}
+@media all and (min-width: 992px) {
+  .hero-section .hero-img {
+    margin-top: 0px;
+    transform: scale(1.3) translateY(-30px) translateX(30px);
+  }
+}
+
+@keyframes animation-horizontalmove {
+  from {
+    left: 10px;
+  }
+  to {
+    left: 50px;
+  }
+}
+@keyframes animation-verticalmove {
+  from {
+    bottom: 40px;
+  }
+  to {
+    bottom: 60px;
+  }
+}
+.section-vision {
+  display: block;
+  width: 100%;
+}
+@media all and (min-width: 1200px) {
+  .section-vision {
+    margin-top: -50px;
+  }
+}
+.section-vision .item {
+  margin-bottom: 30px;
+}
+@media all and (min-width: 1200px) {
+  .section-vision .item {
+    width: 352px;
+    margin-bottom: 0px;
+  }
+}
+.section-vision .item {
+  font-family: "Ageo", sans-serif;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 100px 80px 0 rgba(0, 0, 0, 0.07), 0 41.778px 33.422px 0 rgba(0, 0, 0, 0.05), 0 22.336px 17.869px 0 rgba(0, 0, 0, 0.04), 0 12.522px 10.017px 0 rgba(0, 0, 0, 0.04), 0 6.65px 5.32px 0 rgba(0, 0, 0, 0.03), 0 2.767px 2.214px 0 rgba(0, 0, 0, 0.02);
+  padding: 50px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+}
+.section-vision .item img {
+  max-height: 55px;
+  width: auto;
+}
+
+.section-video {
+  display: block;
+  width: 100%;
+  font-family: "DM Sans", sans-serif;
+}
+.section-video img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+.section-video .info {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 0px;
+  text-align: center;
+  margin-top: 20px;
+}
+@media all and (min-width: 992px) {
+  .section-video .info {
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+@media all and (min-width: 1200px) {
+  .section-video .info {
+    padding-right: 170px;
+  }
+}
+.section-video .icon-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: 84px;
+  height: 84px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.section-testimonials {
+  display: block;
+  width: 100%;
+}
+.section-testimonials .col-lg-6:not(:last-child) {
+  margin-bottom: 40px;
+}
+@media all and (min-width: 1200px) {
+  .section-testimonials .col-lg-6:nth-child(3), .section-testimonials .col-lg-6:nth-child(4) {
+    margin-bottom: 0px;
+  }
+}
+.section-testimonials .container-sm {
+  max-width: 942px;
+  margin-inline: auto;
+}
+.section-testimonials .item {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.section-team {
+  display: block;
+  width: 100%;
+}
+.section-team .item {
+  width: 100%;
+  margin-bottom: 40px;
+}
+@media all and (min-width: 1200px) {
+  .section-team .item {
+    width: 370px;
+    margin-bottom: 0;
+  }
+}
+.section-team .item {
+  height: 370px;
+  border-radius: 10px;
+  border: 2px solid var(--Colors-Grey, #ebeaed);
+  position: relative;
+  font-family: "DM Sans", sans-serif;
+  text-align: center;
+}
+.section-team .item > img {
+  display: inline-block;
+  margin: 50px auto 0px;
+}
+.section-team .item h4 {
+  color: var(--Colors-Heading, #1e0e62);
+  text-align: center;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px; /* 145.455% */
+  margin-top: 30px;
+}
+.section-team .item h5 {
+  color: var(--Colors-Text, rgba(21, 20, 57, 0.4));
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+.section-team .item-social {
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  border-top: 2px solid var(--Colors-Grey, #ebeaed);
+  grid-template-columns: repeat(3, 1fr);
+}
+.section-team .item-social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  height: 100%;
+}
+.section-team .item-social-icon:nth-child(2) {
+  border-left: 2px solid #ebeaed;
+  border-right: 2px solid #ebeaed;
+}
+
+.section-newsletter {
+  display: block;
+  width: 100%;
+}
+.section-newsletter .info {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+@media all and (min-width: 1200px) {
+  .section-newsletter .info {
+    padding-left: 100px;
+  }
+}
+.section-newsletter .info {
+  font-family: "Ageo", sans-serif;
+}
+.section-newsletter .info p {
+  color: #000;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28.5px; /* 158.333% */
+  text-align: center;
+}
+@media all and (min-width: 768px) {
+  .section-newsletter .info p {
+    text-align: left;
+  }
+}
+.section-newsletter .info input[type=text] {
+  border-radius: 49px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  background: #fff;
+  padding: 20px 25px;
+  width: 100%;
+  box-shadow: 0 100px 80px 0 rgba(0, 0, 0, 0.07), 0 41.778px 33.422px 0 rgba(0, 0, 0, 0.05), 0 22.336px 17.869px 0 rgba(0, 0, 0, 0.04), 0 12.522px 10.017px 0 rgba(0, 0, 0, 0.04), 0 6.65px 5.32px 0 rgba(0, 0, 0, 0.03), 0 2.767px 2.214px 0 rgba(0, 0, 0, 0.02);
+}
+.section-newsletter .info input[type=text]::placeholder {
+  color: #000;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28.5px; /* 118.75% */
+}
+
+.hero-section {
+  font-family: "Ageo", sans-serif;
+  text-align: center;
+}
+@media all and (min-width: 992px) {
+  .hero-section {
+    text-align: left;
+  }
+}
+.hero-section h1 {
+  color: #0b1b35;
+  font-size: 55px;
+  line-height: 1;
+}
+@media all and (min-width: 1200px) {
+  .hero-section h1 {
+    font-size: 70px;
+    line-height: 81px; /* 115.714% */
+  }
+}
+.hero-section h1 {
+  font-weight: 850;
+}
+.hero-section p {
+  color: #000;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 28.5px; /* 129.545% */
+}
+@media all and (min-width: 992px) {
+  .hero-section p {
+    padding-right: 80px;
+  }
+}
+
+.section-vision h4 {
+  color: #000;
+  text-align: center;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.2; /* 79.167% */
+}
+
+.section-video .info h3 {
+  color: var(--Colors-Heading, #1e0e62);
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px; /* 145.455% */
+}
+.section-video .info p {
+  color: var(--Colors-Text, rgba(21, 20, 57, 0.4));
+  /* Text / Paragraph */
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+}
+
+.section-testimonials .item {
+  font-family: "DM Sans", sans-serif;
+}
+.section-testimonials .item p {
+  color: #0b1b35;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  margin-bottom: 10px;
+  line-height: 28px; /* 155.556% */
+}
+.section-testimonials .item span {
+  color: #0b1b35;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 26px; /* 185.714% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.3;
+}
+
+/*# sourceMappingURL=style.css.map */

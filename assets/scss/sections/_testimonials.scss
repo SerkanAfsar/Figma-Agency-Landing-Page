@@ -1,0 +1,26 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+
+.section-testimonials {
+  display: block;
+  width: 100%;
+  .col-lg-6 {
+    &:not(:last-child) {
+      margin-bottom: 40px;
+    }
+    &:nth-child(3),
+    &:nth-child(4) {
+      @include respond-up(xl) {
+        margin-bottom: 0px;
+      }
+    }
+  }
+  .container-sm {
+    max-width: 942px;
+    margin-inline: auto;
+  }
+  .item {
+    @include flex-box(row, flex-start, flex-start);
+    gap: 30px;
+  }
+}

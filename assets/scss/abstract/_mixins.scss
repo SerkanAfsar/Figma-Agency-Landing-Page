@@ -1,0 +1,18 @@
+@use "sass:map";
+@use "./variables" as *;
+@mixin flex-box(
+  $flexDirection: row,
+  $justifyContent: center,
+  $alignItems: center
+) {
+  display: flex;
+  justify-content: $justifyContent;
+  align-items: $alignItems;
+  flex-direction: $flexDirection;
+}
+
+@mixin respond-up($breakPoint) {
+  @media all and (min-width: map.get($grid-breakpoints,$breakPoint)) {
+    @content;
+  }
+}

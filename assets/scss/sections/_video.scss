@@ -1,0 +1,41 @@
+@use "../abstract/mixins" as *;
+@use "../abstract/variables" as *;
+.section-video {
+  display: block;
+  width: 100%;
+  font-family: $fontDmSans;
+
+  img {
+    width: 100%;
+    display: block;
+    height: auto;
+  }
+  .info {
+    height: 100%;
+    @include flex-box(column, center, center);
+    gap: 10px;
+    padding-right: 0px;
+    text-align: center;
+    margin-top: 20px;
+    @include respond-up(lg) {
+      justify-content: flex-start;
+      align-items: flex-start;
+
+      text-align: left;
+    }
+    @include respond-up(xl) {
+      padding-right: 170px;
+    }
+  }
+  .icon-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: block;
+    width: 84px;
+    height: 84px;
+    z-index: 10;
+    cursor: pointer;
+  }
+}

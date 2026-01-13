@@ -1,0 +1,41 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+.header {
+  display: block;
+  width: 100%;
+  font-family: $fontAgeo;
+  color: $colorBlack;
+  position: relative;
+  z-index: 10;
+  .navbar {
+    &-brand {
+      max-width: 180px;
+      @include respond-up(md) {
+        max-width: auto;
+      }
+    }
+    &-nav {
+      @include respond-up(xl) {
+        gap: 40px;
+        &.second {
+          gap: 10px;
+        }
+      }
+    }
+
+    .nav-link {
+      font-size: 18px;
+      font-weight: 500;
+      font-style: normal;
+      line-height: 28.5px;
+    }
+    .btn {
+      width: auto;
+      margin: 0px;
+      margin-left: -5px !important;
+      @include respond-up(xl) {
+        margin: 0px !important;
+      }
+    }
+  }
+}

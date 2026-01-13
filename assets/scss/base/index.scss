@@ -1,0 +1,19 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+html,
+body {
+  margin: 0px;
+  padding: 0px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+main {
+  display: block;
+  width: 100%;
+}
+@include respond-up(xxl) {
+  .container {
+    max-width: 1170px;
+  }
+}

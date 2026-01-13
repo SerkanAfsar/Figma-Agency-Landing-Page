@@ -1,0 +1,68 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+.section-team {
+  display: block;
+  width: 100%;
+  .item {
+    width: 100%;
+    margin-bottom: 40px;
+    @include respond-up(xl) {
+      width: 370px;
+      margin-bottom: 0;
+    }
+    height: 370px;
+    border-radius: 10px;
+    border: 2px solid var(--Colors-Grey, #ebeaed);
+
+    position: relative;
+
+    font-family: $fontDmSans;
+    text-align: center;
+    & > img {
+      display: inline-block;
+      margin: 50px auto 0px;
+    }
+    h4 {
+      color: var(--Colors-Heading, #1e0e62);
+      text-align: center;
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 32px; /* 145.455% */
+      margin-top: 30px;
+    }
+    h5 {
+      color: var(--Colors-Text, rgba(21, 20, 57, 0.4));
+      text-align: center;
+
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 26px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 20px;
+    }
+
+    &-social {
+      position: absolute;
+      bottom: 0px;
+      left: 0px;
+      right: 0px;
+      width: 100%;
+      height: 60px;
+      display: grid;
+      border-top: 2px solid var(--Colors-Grey, #ebeaed);
+      grid-template-columns: repeat(3, 1fr);
+      &-icon {
+        @include flex-box;
+        width: 100%;
+        height: 100%;
+        &:nth-child(2) {
+          border-left: 2px solid #ebeaed;
+          border-right: 2px solid #ebeaed;
+        }
+      }
+    }
+  }
+}

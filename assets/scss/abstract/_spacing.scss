@@ -1,0 +1,60 @@
+@use "./variables" as *;
+@use "sass:math";
+@each $key, $value in $grid-breakpoints {
+  @media all and (min-width: $value) {
+    @for $i from 1 through 15 {
+      $val: 0px;
+      @if $key== "xs" {
+        $val: $i * 8 * math.div(400px, 1400px);
+      } @else {
+        $val: $i * 8 * math.div($value, 1400px);
+      }
+
+      .p-#{$i} {
+        padding: #{$val}px;
+      }
+      .py-#{$i} {
+        padding: #{$val}px 0px;
+      }
+      .px-#{$i} {
+        padding: 0px #{$i}px;
+      }
+
+      .pt-#{$i} {
+        padding-top: #{$val}px;
+      }
+      .pl-#{$i} {
+        padding-left: #{$val}px;
+      }
+      .pr-#{$i} {
+        padding-right: #{$val}px;
+      }
+      .pb-#{$i} {
+        padding-bottom: #{$val}px;
+      }
+
+      .m-#{$i} {
+        margin: #{$val}px;
+      }
+      .my-#{$i} {
+        margin: #{$val}px 0px;
+      }
+      .mx-#{$i} {
+        margin: 0px #{$val}px;
+      }
+
+      .mt-#{$i} {
+        margin-top: #{$val}px;
+      }
+      .ml-#{$i} {
+        margin-left: #{$val}px;
+      }
+      .mr-#{$i} {
+        margin-right: #{$val}px;
+      }
+      .mb-#{$i} {
+        margin-bottom: #{$val}px;
+      }
+    }
+  }
+}

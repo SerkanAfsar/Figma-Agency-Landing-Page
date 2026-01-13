@@ -1,0 +1,27 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+.section-title {
+  font-family: $fontAgeo;
+  text-align: center;
+  font-style: normal;
+  h2 {
+    display: block;
+    width: 100%;
+    color: $grayColor;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 28.5px; /* 203.571% */
+    letter-spacing: 6.3px;
+  }
+  h3 {
+    display: block;
+    color: $fontColor;
+    font-size: 40px;
+    line-height: 1.3;
+    @include respond-up(xl) {
+      margin-top: 20px;
+      font-size: 52px;
+    }
+    font-weight: 700;
+  }
+}

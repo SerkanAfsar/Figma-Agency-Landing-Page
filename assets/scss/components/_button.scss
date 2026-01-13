@@ -1,0 +1,22 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixins" as *;
+.btn {
+  padding: 10px 30px;
+  border-radius: 10px;
+  @include flex-box;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  &-primary {
+    background: $primaryColor;
+    color: #fff;
+    &:hover {
+      background: $colorBlack;
+    }
+  }
+  &-outlined {
+    background: transparent;
+    border: 1px solid #ebeaed;
+    border-radius: 100px;
+  }
+}
